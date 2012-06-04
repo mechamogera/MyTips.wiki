@@ -2,7 +2,8 @@
  * bundle install
  * Guardfile作成
 ```
-bundel exec guard init spork
+guard init spork
+guard init test
 ```
  * Guardスタート
 ```
