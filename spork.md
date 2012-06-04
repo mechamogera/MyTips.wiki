@@ -61,4 +61,5 @@ sys	0m0.028s
 ```
 
 ## 参照
+ * [Spork-testunit - speed up testing of Rails #Ruby - Qiita](http://qiita.com/items/1556)
  * [Spork+Guardによる高速自動テスト - 祈れ、そして働け ～ Ora et labora](http://d.hatena.ne.jp/tetsuyai/20110916/1316192949)
