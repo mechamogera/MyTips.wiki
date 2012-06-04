@@ -4,3 +4,7 @@
 ```
 bundel exec guard init spork
 ```
+ * Guardスタート
+```
+guard
+```
