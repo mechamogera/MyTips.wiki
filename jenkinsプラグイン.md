@@ -34,3 +34,6 @@
  * ジョブの設定の変更履歴を記録し、前の変更点からの差分を知ることができる。
 
 ### [Throttle Concurrent Builds Plugin](http://wiki.jenkins-ci.org/display/JENKINS/Throttle+Concurrent+Builds+Plugin)
+
+### [PostBuildScript Plugin](https://wiki.jenkins-ci.org/display/JENKINS/PostBuildScript+Plugin)
+ * 
