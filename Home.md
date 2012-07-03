@@ -3,3 +3,4 @@ Welcome to the MyTips wiki!
  * [[guard]]
  * jenkins
   * [[jenkinsプラグイン]]
+  * [[Jenkins Tips]]
