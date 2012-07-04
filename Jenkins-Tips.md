@@ -13,9 +13,9 @@
   1. 「権限管理」を「ログイン済みユーザーに許可」に
 
  * 権限付与に失敗しバックアップも取っていない場合のリカバリ手順([参照](https://wiki.jenkins-ci.org/display/JENKINS/Disable+security))
-  * 権限付与に失敗の例：ユーザーの作成をせずに上記の手順を最後まで実行するとログインもサインアップもできなくなりWebからの設定変更も不可能になる
   1. Jenkinsを止める
   1. $JENKINS_HOME/config.xml中の<useSecurity>true</useSecurity>をfalseにする
   1. authorizationStrategyとsecurityRealm要素を削除する
   1. Jenkinsを開始する
   1. 上記でダメな場合はconfig.xmlを消す(名前を変える)
+ * 権限付与に失敗の例：ユーザーの作成をせずに上記の手順を最後まで実行するとログインもサインアップもできなくなりWebからの設定変更も不可能になる
