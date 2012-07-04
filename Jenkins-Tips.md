@@ -1,6 +1,5 @@
 ## 夜間に実施したビルド結果を確認する
- * 夜間にビルドした結果を朝にAPIでチェックして結果をIRCに通知している。
- * [ソースコード](https://github.com/mechamogera/MyTips/tree/master/jenkins-ircbot)
+ * [Rubyスクリプト](https://github.com/mechamogera/MyTips/tree/master/jenkins-ircbot)で夜間にビルドした結果を朝にAPIでチェックして結果をIRCに通知している。
 
 ## アクセス権限の付与
  * Jenkins独自のユーザー管理にする場合の手順(ログインしたユーザーのみアクセスが可能にする)
