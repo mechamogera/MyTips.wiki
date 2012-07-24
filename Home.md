@@ -4,3 +4,5 @@ Welcome to the MyTips wiki!
  * jenkins
   * [[jenkinsプラグイン]]
   * [[Jenkins Tips]]
+ * aws
+  * 
