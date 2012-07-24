@@ -5,4 +5,4 @@ Welcome to the MyTips wiki!
   * [[jenkinsプラグイン]]
   * [[Jenkins Tips]]
  * aws
-  * 
+  * [[EC2とS3をさわってみる]]
