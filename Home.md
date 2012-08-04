@@ -6,3 +6,4 @@ Welcome to the MyTips wiki!
   * [[Jenkins Tips]]
  * aws
   * [[EC2とS3をさわってみる]]
+  * [[Amazon Linuxにrvmを導入する]]
