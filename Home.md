@@ -7,3 +7,4 @@ Welcome to the MyTips wiki!
  * aws
   * [[EC2とS3をさわってみる]]
   * [[Amazon Linuxにrvmを導入する]]
+  * [[CloudFrontについてのメモ]]
