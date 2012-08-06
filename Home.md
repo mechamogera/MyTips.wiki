@@ -9,6 +9,9 @@ Welcome to the MyTips wiki!
  * [[jenkinsプラグイン]]
  * [[Jenkins Tips]]
 
+### chef
+ * [[chef soloを試してみる]]
+
 ### aws
  * [[EC2とS3をさわってみる]]
  * [[Amazon Linuxにrvmを導入する]]
