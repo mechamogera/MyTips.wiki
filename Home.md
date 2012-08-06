@@ -7,4 +7,5 @@ Welcome to the MyTips wiki!
  * aws
   * [[EC2とS3をさわってみる]]
   * [[Amazon Linuxにrvmを導入する]]
+  * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
   * [[CloudFrontについてのメモ]]
