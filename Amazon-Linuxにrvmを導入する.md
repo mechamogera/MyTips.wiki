@@ -4,11 +4,20 @@
 
 ## 導入手順
 * [RVM: Ruby Version Manager - Installing RVM](https://rvm.io/rvm/install/)を参照して導入
+### シングルユーザでの導入
 ```
 sudo yum install -y gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison iconv-devel
 curl -L https://get.rvm.io | bash -s stable
 source /home/ec2-user/.rvm/scripts/rvm
 rvm install 1.9.3
+```
+
+### マルチユーザでの導入
+```
+sudo yum install -y gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison iconv-devel
+curl -L https://get.rvm.io | sudo bash -s stable
+source /etc/profile.d/rvm.sh
+rvmsudo rvm install 1.9.3
 ```
 
 ## cloud-initでの導入
