@@ -15,6 +15,7 @@ chef-solo -c /tmp/MyTips/chef-test/chef-repo/.chef/solo.rb -j /tmp/MyTips/chef-t
 ```
 
 ### はまった
+ * cloud-initでやろうと思っていたが''を付ける付けないがよくわからなかったのでやめた
  * microインスタンスだとsshログインできるようになった時点ではまだ処理は完了しておらず処理完了を待つ必要がある
 
 ## レシピ作成手順
