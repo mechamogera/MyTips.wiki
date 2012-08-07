@@ -16,6 +16,7 @@ Welcome to the MyTips wiki!
  * [[EC2とS3をさわってみる]]
  * [[Amazon Linuxにrvmを導入する]]
  * [[CloudFrontについてのメモ]]
+ * [[RDSのcharacter setをutf8に]]
  * IAM
   * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
   * [[IAM roleを設定しEC2でS3特定バケットにアクセスできるようにする]]
