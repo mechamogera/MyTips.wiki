@@ -1,5 +1,5 @@
 1. 事前準備
- * [Amazon RDS Command Line Toolkit|http://aws.amazon.com/developertools/Amazon-RDS/2928]を導入して環境変数を設定しておく
+ * [Amazon RDS Command Line Toolkit](http://aws.amazon.com/developertools/Amazon-RDS/2928)を導入して環境変数を設定しておく
 ```
 # 以下のような感じで設定した(~/.ec2/には証明書配置済)
 export EC2_PRIVATE_KEY="$(/bin/ls "$HOME"/.ec2/pk-*.pem | /usr/bin/head -1)"
