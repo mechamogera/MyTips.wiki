@@ -1,7 +1,15 @@
+1. 事前準備
+ * [Amazon RDS Command Line Toolkit|http://aws.amazon.com/developertools/Amazon-RDS/2928]を導入して環境変数を設定しておく
+```
+# 以下のような感じで設定した(~/.ec2/には証明書配置済)
+export EC2_PRIVATE_KEY="$(/bin/ls "$HOME"/.ec2/pk-*.pem | /usr/bin/head -1)"
+export EC2_CERT="$(/bin/ls "$HOME"/.ec2/cert-*.pem | /usr/bin/head -1)"
+export EC2_REGION=ap-northeast-1
+```
 1. DB Parameter Groupsの作成
- 1. Management ConsoleのRDSでCreate DB Parameter Groupを実行(以下のようなGroupを作成した)
-  * Name:mysqlsetting
-  * Family:mysql5.5
+ * Management ConsoleのRDSでCreate DB Parameter Groupを実行(以下のようなGroupを作成した)
+ * Name:mysqlsetting
+ * Family:mysql5.5
 1. DB Parameter Groupsの確認
 ```
 $ rds-describe-db-parameter-groups 
