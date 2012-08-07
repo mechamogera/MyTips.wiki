@@ -8,7 +8,9 @@ yum install -y git gcc-c++ patch readline readline-devel zlib zlib-devel libyaml
 curl -L https://get.rvm.io | bash -s stable
 source /etc/profile.d/rvm.sh
 rvm install 1.9.3
+rvm use 1.9.3
 gem install chef --no-rdoc --no-ri
+git clone https://github.com/mechamogera/MyTips.git /tmp/MyTips
 ```
 
 ## レシピ作成手順
