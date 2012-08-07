@@ -1,6 +1,6 @@
  * awsのec2でchef soloを試してみる
 
-## 前準備
+## User Dataとchef soloを試してみる
  * インスタンス作成時にUser Dataに以下を指定
 ```
 #!/bin/bash
