@@ -44,3 +44,11 @@ packages:
 runcmd:
  - [sudo, -u, ec2-user, curl, -L, https://get.rvm.io, |, bash, -s, stable]
 ```
+
+## はまった
+* runcmdの部分を''で囲まないと正しく動作しない場合がありそう
+ * /var/log/messagesを見ると以下のようなエラーが発生している
+```
+Failed loading of cloud config '/var/lib/cloud/data/cloud-config.txt'. Continuing with empty config
+```
+ * [AWS Developer Forums: CloudInit fails for #cloud-config ...](https://forums.aws.amazon.com/message.jspa?messageID=292367)
