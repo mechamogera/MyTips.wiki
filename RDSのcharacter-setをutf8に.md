@@ -1,6 +1,7 @@
-
 1. DB Parameter Groupsの作成
- 1. Management ConsoleのRDSでCreate DB Parameter Groupを実行
+ 1. Management ConsoleのRDSでCreate DB Parameter Groupを実行(以下のようなGroupを作成した)
+  * Name:mysqlsetting
+  * Family:mysql5.5
 1. DB Parameter Groupsの確認
 ```
 $ rds-describe-db-parameter-groups 
