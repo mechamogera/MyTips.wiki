@@ -4,6 +4,7 @@
 
 ## 導入手順
 * [RVM: Ruby Version Manager - Installing RVM](https://rvm.io/rvm/install/)を参照して導入
+
 ### シングルユーザでの導入
 ```
 sudo yum install -y gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison iconv-devel
