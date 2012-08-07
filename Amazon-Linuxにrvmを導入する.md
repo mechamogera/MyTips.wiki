@@ -51,4 +51,4 @@ runcmd:
 ```
 Failed loading of cloud config '/var/lib/cloud/data/cloud-config.txt'. Continuing with empty config
 ```
- * [AWS Developer Forums: CloudInit fails for #cloud-config ...](https://forums.aws.amazon.com/message.jspa?messageID=292367)
+ * [AWS Developer Forums: CloudInit fails for #cloud-config ...](https://forums.aws.amazon.com/message.jspa?messageID=292367)参照
