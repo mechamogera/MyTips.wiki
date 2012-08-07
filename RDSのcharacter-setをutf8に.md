@@ -19,6 +19,7 @@ DBPARAMETERGROUP  default.mysql5.5  mysql5.5  Default parameter group for mysql5
 DBPARAMETERGROUP  mysqlsetting      mysql5.5  mysql original setting
 ```
 1. DB Parameter Groupsの設定
+ * Management Consoleから設定できないのでコマンドラインで
 ```
 $ rds-modify-db-parameter-group mysqlsetting --parameters "name=character_set_client, value=utf8, method=immediate"
 $ rds-modify-db-parameter-group mysqlsetting --parameters "name=character_set_connection, value=utf8, method=immediate"
