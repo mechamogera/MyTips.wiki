@@ -27,7 +27,7 @@ $ rds-modify-db-parameter-group mysqlsetting --parameters "name=character_set_fi
 $ rds-modify-db-parameter-group mysqlsetting --parameters "name=character_set_results, value=utf8, method=immediate"
 $ rds-modify-db-parameter-group mysqlsetting --parameters "name=character_set_server, value=utf8, method=immediate"
 ```
-1. RDSでのDatabaseの確認
+1. RDSでのDatabaseの確認(作成したDB Parameter GroupsをInstance作成時に指定する)
  * Instance作成時に設定したDatabase(なぜかcharacter_set_databaseがlatin1に)
 ```
 mysql> use default_db
