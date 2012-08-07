@@ -1,3 +1,5 @@
+## 設定手順
+
 1. 事前準備
  * [Amazon RDS Command Line Toolkit](http://aws.amazon.com/developertools/Amazon-RDS/2928)を導入して環境変数を設定しておく
 ```
@@ -24,6 +26,42 @@ $ rds-modify-db-parameter-group mysqlsetting --parameters "name=character_set_da
 $ rds-modify-db-parameter-group mysqlsetting --parameters "name=character_set_filesystem, value=utf8, method=immediate"
 $ rds-modify-db-parameter-group mysqlsetting --parameters "name=character_set_results, value=utf8, method=immediate"
 $ rds-modify-db-parameter-group mysqlsetting --parameters "name=character_set_server, value=utf8, method=immediate"
+```
+1. RDSでのDatabaseの確認
+ * Instance作成時に設定したDatabase(なぜかcharacter_set_databaseがlatin1に)
+```
+mysql> use default_db
+mysql> show variables like '%character%';
++--------------------------+-------------------------------------------+
+| Variable_name            | Value                                     |
++--------------------------+-------------------------------------------+
+| character_set_client     | utf8                                      |
+| character_set_connection | utf8                                      |
+| character_set_database   | latin1                                    |
+| character_set_filesystem | utf8                                      |
+| character_set_results    | utf8                                      |
+| character_set_server     | utf8                                      |
+| character_set_system     | utf8                                      |
+| character_sets_dir       | /rdsdbbin/mysql-5.5.20.R1/share/charsets/ |
++--------------------------+-------------------------------------------+
+```
+ * 自分で作ったDatabase(全てutf-8に)
+```
+mysql> create database test;
+mysql> use test
+mysql> show variables like '%character%';
++--------------------------+-------------------------------------------+
+| Variable_name            | Value                                     |
++--------------------------+-------------------------------------------+
+| character_set_client     | utf8                                      |
+| character_set_connection | utf8                                      |
+| character_set_database   | utf8                                      |
+| character_set_filesystem | utf8                                      |
+| character_set_results    | utf8                                      |
+| character_set_server     | utf8                                      |
+| character_set_system     | utf8                                      |
+| character_sets_dir       | /rdsdbbin/mysql-5.5.20.R1/share/charsets/ |
++--------------------------+-------------------------------------------+
 ```
 
 ## 参照サイト
