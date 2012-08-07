@@ -46,7 +46,7 @@ runcmd:
  - [sudo, -u, ec2-user, curl, -L, https://get.rvm.io, |, bash, -s, stable]
 ```
 
-## はまった
+### はまった
 * runcmdの部分を''で囲まないと正しく動作しない場合がありそう
  * /var/log/messagesを見ると以下のようなエラーが発生している
 ```
