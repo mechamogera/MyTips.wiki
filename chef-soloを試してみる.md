@@ -1,6 +1,13 @@
+ * awsのec2でchef soloを試してみる
+
 ## 前準備
- * chef soloの導入
+ * インスタンス作成時にUser Dataに以下を指定
 ```
+#!/bin/bash
+yum install -y git gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison iconv-devel
+curl -L https://get.rvm.io | bash -s stable
+source /etc/profile.d/rvm.sh
+rvm install 1.9.3
 gem install chef --no-rdoc --no-ri
 ```
 
