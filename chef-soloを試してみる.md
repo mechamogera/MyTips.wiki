@@ -22,6 +22,7 @@ chef-solo -c /tmp/MyTips/chef-test/chef-repo/.chef/solo.rb -j /tmp/MyTips/chef-t
 
 
 ## 参考サイト
- * [Rubyist Magazine - Chef でサーバ管理を楽チンにしよう！ (第 1 回)|http://jp.rubyist.net/magazine/?0035-ChefInDECOLOG]
- * [Rubyist Magazine - Chef でサーバ管理を楽チンにしよう！ (第 2 回)|http://jp.rubyist.net/magazine/?0037-ChefInDECOLOG]
+ * [Resources - Chef - Opscode Open Source Wiki](http://wiki.opscode.com/display/chef/Resources)
+ * [Rubyist Magazine - Chef でサーバ管理を楽チンにしよう！ (第 1 回)](http://jp.rubyist.net/magazine/?0035-ChefInDECOLOG)
+ * [Rubyist Magazine - Chef でサーバ管理を楽チンにしよう！ (第 2 回)](http://jp.rubyist.net/magazine/?0037-ChefInDECOLOG)
  * [chef-soloで作業環境構築の自動化 | ひげろぐ](http://higelog.brassworks.jp/?p=654)
