@@ -12,6 +12,9 @@ Welcome to the MyTips wiki!
 ### chef
  * [[chef soloを試してみる]]
 
+### capystrano 
+ * [[capystranoを試してみる]]
+
 ### aws
  * [[EC2とS3をさわってみる]]
  * [[Amazon Linuxにrvmを導入する]]
