@@ -14,8 +14,17 @@ $ vi config/deploy.rb
 set :application, "hoge"
 set :user, "ec2-user"
 #set :password, "hoge"
+
 ssh_options[:keys] = %w(/home/hoge/.ssh/key.pem)
 ssh_options[:auth_methods] = %w(publickey)
+
+# socks5プロキシを使う場合
+#require 'net/ssh/proxy/socks5'
+#sshproxy = Net::SSH::Proxy::SOCKS5.new('hoge', 
+#                                       1080, 
+#                                       :user => 'hoge', 
+#                                       :password => 'hoge')
+#ssh_options[:proxy] = sshproxy
 
 role :ec2, "XXX.compute.amazonaws.com"
 
