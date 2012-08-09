@@ -19,7 +19,13 @@ chef-solo -c /tmp/MyTips/chef-test/chef-repo/.chef/solo.rb -j /tmp/MyTips/chef-t
  * microインスタンスだとsshログインできるようになった時点ではまだ処理は完了しておらず処理完了を待つ必要がある
 
 ## レシピ作成手順
-
+ * [Chef Repository - Chef - Opscode Open Source Wiki|http://wiki.opscode.com/display/chef/Chef+Repository]参照
+```
+git clone git://github.com/opscode/chef-repo.git
+cd chef-repo
+knife cookbook create hoge -o cookbooks
+```
+ * [こんな感じ](https://github.com/mechamogera/MyTips/tree/master/chef-test/chef-repo/cookbooks)でレシピ作った
 
 ## 参考サイト
  * [Resources - Chef - Opscode Open Source Wiki](http://wiki.opscode.com/display/chef/Resources)
