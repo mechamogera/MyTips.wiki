@@ -5,7 +5,7 @@
  * ruby 1.9.3p125 (2012-02-16 revision 34643) [x86_64-darwin10.8.0]
  * aproxacs-s3sync-1.3.6
 
-h2. s3cmdとs3syncの導入、初期設定
+## s3cmdとs3syncの導入、初期設定
  1. gemの導入
   * [Issue #86: s3sync support · meskyanichi/backup](https://github.com/meskyanichi/backup/issues/86)参照
 ```
