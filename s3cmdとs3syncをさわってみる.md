@@ -14,11 +14,12 @@ $ gem install aproxacs-s3sync
 # Ruby1.8系ならこれ？
 $ gem install s3sync
 ```
- 1. 環境変数の設定
+ 1. 環境設定
   * [aproxacs/s3sync](https://github.com/aproxacs/s3sync)参照
   * [AmazonS3が安すぎるのでデータバックアップ置き場にした | Azrael](http://zafiel.wingall.com/archives/2657)参照
+  * 以下のような環境変数を指定する
 ```
-export AWS_CALLING_FORMAT="SUBDOMAIN"
+export AWS_CALLING_FORMAT="SUBDOMAIN" # これをしておかないとAWS_CALLING_FORMATにSUBDOMAINを指定しろというエラーになる場合がある
 export AWS_ACCESS_KEY_ID=[任意の値]
 export AWS_SECRET_ACCESS_KEY=[任意の値]
 # proxyを利用する場合
@@ -26,6 +27,23 @@ export AWS_SECRET_ACCESS_KEY=[任意の値]
 # export HTTP_PROXY_PORT=[任意の値]
 # export HTTP_PROXY_USER=[任意の値]
 # export HTTP_PROXY_PASSWORD=[任意の値]
+```
+  * 以下のファイルを下記のような内容で保存しても良い
+```
+$S3CONF/s3config.yml
+$HOME/.s3conf/s3config.yml
+/etc/s3conf/s3config.yml
+```
+```
+AWS_ACCESS_KEY_ID : [任意の値]
+AWS_SECRET_ACCESS_KEY : [任意の値]
+# proxyを利用する場合
+# HTTP_PROXY_HOST : [任意の値]
+# HTTP_PROXY_PORT : [任意の値]
+#HTTP_PROXY_USER : [任意の値]
+# HTTP_PROXY_PASSWORD : [任意の値]
+# 効くのか不明
+AWS_CALLING_FORMAT : "SUBDOMAIN"
 ```
  1. コードの修正
   * このままs3cmdを実行するとエラーが出るので修正
