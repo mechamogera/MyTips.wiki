@@ -40,7 +40,7 @@ AWS_SECRET_ACCESS_KEY : [任意の値]
 # proxyを利用する場合
 # HTTP_PROXY_HOST : [任意の値]
 # HTTP_PROXY_PORT : [任意の値]
-#HTTP_PROXY_USER : [任意の値]
+# HTTP_PROXY_USER : [任意の値]
 # HTTP_PROXY_PASSWORD : [任意の値]
 # 効くのか不明
 AWS_CALLING_FORMAT : "SUBDOMAIN"
