@@ -1,6 +1,6 @@
  * s3cmdとs3syncでs3をさわってみる
 
-h2. 導入環境
+## 導入環境
  * rvm 1.10.3
  * ruby 1.9.3p125 (2012-02-16 revision 34643) [x86_64-darwin10.8.0]
  * aproxacs-s3sync-1.3.6
