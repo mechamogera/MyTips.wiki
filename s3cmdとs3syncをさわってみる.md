@@ -17,8 +17,7 @@ $ gem install s3sync
  1. 環境設定
   * [aproxacs/s3sync](https://github.com/aproxacs/s3sync)参照
   * [AmazonS3が安すぎるのでデータバックアップ置き場にした | Azrael](http://zafiel.wingall.com/archives/2657)参照
-  * IAM
-
+  * IAMのroleは効かない感じ
   * 以下のような環境変数を指定する
 ```
 export AWS_CALLING_FORMAT="SUBDOMAIN" # これをしておかないとAWS_CALLING_FORMATにSUBDOMAINを指定しろというエラーになる場合がある
