@@ -36,6 +36,7 @@ $HOME/.s3conf/s3config.yml
 /etc/s3conf/s3config.yml
 ```
 ```
+AWS_CALLING_FORMAT : "SUBDOMAIN"
 AWS_ACCESS_KEY_ID : [任意の値]
 AWS_SECRET_ACCESS_KEY : [任意の値]
 # proxyを利用する場合
@@ -43,8 +44,6 @@ AWS_SECRET_ACCESS_KEY : [任意の値]
 # HTTP_PROXY_PORT : [任意の値]
 # HTTP_PROXY_USER : [任意の値]
 # HTTP_PROXY_PASSWORD : [任意の値]
-# 効くのか不明
-AWS_CALLING_FORMAT : "SUBDOMAIN"
 ```
  1. コードの修正
   * このままs3cmdを実行するとエラーが出るので修正
