@@ -53,7 +53,7 @@ AWS_CALLING_FORMAT : "SUBDOMAIN"
 ```
   * [Issue 7 - s3sync-s3cmd - SimpleDelegator - Missing Require in Ruby 1.9.2 - s3sync and s3cmd are ruby command-line interfaces to the Amazon S3 system. - Google Project Hosting](http://code.google.com/p/s3sync-s3cmd/issues/detail?id=7)を参照
 ```
-$ vi [aproxacs-s3sync]/lib/s3sync/HTTPStreaming.rb
+$ vi [aproxacs-s3sync gemのhome]/lib/s3sync/HTTPStreaming.rb
 # 以下を追加
 require 'delegate'
 ```
