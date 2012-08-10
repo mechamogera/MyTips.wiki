@@ -15,7 +15,7 @@ gem install aproxacs-s3sync
 gem install s3sync
 ```
  1. 環境変数の設定
-  * [aproxacs/s3sync|https://github.com/aproxacs/s3sync]参照
+  * [aproxacs/s3sync](https://github.com/aproxacs/s3sync)参照
   * [AmazonS3が安すぎるのでデータバックアップ置き場にした | Azrael](http://zafiel.wingall.com/archives/2657)参照
 ```
 export AWS_CALLING_FORMAT="SUBDOMAIN"
