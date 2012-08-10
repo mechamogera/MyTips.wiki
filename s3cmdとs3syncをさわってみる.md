@@ -10,9 +10,9 @@
   * [Issue #86: s3sync support · meskyanichi/backup](https://github.com/meskyanichi/backup/issues/86)参照
 ```
 # Ruby1.9系
-gem install aproxacs-s3sync
+$ gem install aproxacs-s3sync
 # Ruby1.8系ならこれ？
-gem install s3sync
+$ gem install s3sync
 ```
  1. 環境変数の設定
   * [aproxacs/s3sync](https://github.com/aproxacs/s3sync)参照
@@ -34,7 +34,7 @@ export AWS_SECRET_ACCESS_KEY=[任意の値]
 ```
   * [Issue 7 - s3sync-s3cmd - SimpleDelegator - Missing Require in Ruby 1.9.2 - s3sync and s3cmd are ruby command-line interfaces to the Amazon S3 system. - Google Project Hosting](http://code.google.com/p/s3sync-s3cmd/issues/detail?id=7)を参照
 ```
-vi [aproxacs-s3sync]/lib/s3sync/HTTPStreaming.rb
+$ vi [aproxacs-s3sync]/lib/s3sync/HTTPStreaming.rb
 # 以下を追加
 require 'delegate'
 ```
