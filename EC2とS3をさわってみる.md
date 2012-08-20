@@ -13,6 +13,20 @@
   * [はじめてのアマゾンクラウド③『S3にwebコンテンツを保存』](http://www.slideshare.net/kentamagawa/s3web)
 
 ## aws-sdk gemでさわってみる
+ * aws-sdkの導入
+```
+gem install aws-sdk
+```
+ * アクセスキーを確認
+ * 設定ファイル作成
+```
+access_key_id: [アクセスキー ID]
+secret_access_key: [シークレットアクセスキー]
+# :proxy_uri: http://[ユーザ名]:[パスワード]@[ホスト]:[ポート]
+```
+ * サンプルスクリプト作成
+  * [Module: AWS — Documentation for amazonwebservices/aws-sdk-for-ruby (master)文書](http://rubydoc.info/github/amazonwebservices/aws-sdk-for-ruby/master/AWS)参照
+　* [amazonwebservices/aws-sdk-for-ruby](https://github.com/amazonwebservices/aws-sdk-for-ruby)参照
 
 ## ec2-api-toolsを使ってみる
  * コマンドラインからインスタンス作ったりEBS操作できたりする
