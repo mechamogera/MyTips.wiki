@@ -18,6 +18,7 @@ Welcome to the MyTips wiki!
 ### aws
  * [[EC2とS3をさわってみる]]
  * [[s3cmdとs3syncをさわってみる]]
+ * [[CloudWatchをさわってみる]]
  * [[Amazon Linuxにrvmを導入する]]
  * [[CloudFrontについてのメモ]]
  * [[RDSのcharacter setをutf8に]]
