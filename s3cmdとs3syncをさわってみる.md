@@ -56,3 +56,14 @@ $ vi [aproxacs-s3sync gemのhome]/lib/s3sync/HTTPStreaming.rb
 # 以下を追加
 require 'delegate'
 ```
+
+## s3synの使用例
+ * ローカルからs3へ
+```
+rais hoge
+s3sync -r --delete hoge [bucket名]:data/
+```
+ * s3からローカルへ
+```
+s3sync -n --delete -r [bucket名]:data/hoge /var --exclude='(/\.bundle)|(/vendor/bundle)|(/log/[^/]*\.log)|(/db/[^/]*\.sqlite3)
+```
