@@ -60,10 +60,10 @@ require 'delegate'
 ## s3synの使用例
  * ローカルからs3へ
 ```
-rais hoge
+rais hoge --database sqlite3
 s3sync -r --delete hoge [bucket名]:data/
 ```
- * s3からローカルへ
+ * s3からローカルへ(-nでドライラン)
 ```
-s3sync -n --delete -r [bucket名]:data/hoge /var --exclude='(/\.bundle)|(/vendor/bundle)|(/log/[^/]*\.log)|(/db/[^/]*\.sqlite3)'
+s3sync --delete -r [bucket名]:data/hoge /var --exclude='(/\.bundle)|(/vendor/bundle)|(/log/[^/]*\.log)|(/db/[^/]*\.sqlite3)'
 ```
