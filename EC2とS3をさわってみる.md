@@ -49,7 +49,7 @@ export EC2_HOME="/usr/local/Library/LinkedKegs/ec2-api-tools/jars"
 ```
  1. IAMユーザ作成と証明書設定
   * 手順は[雑記帳 - IAMアカウントでX.509証明書が使えるようにする](http://www.fprog.org/~mura-masa/diary/?date=20111114)参照
-  * 一部のコマンドラインツールで秘密鍵が使えないことがあるので[こちら|https://forums.aws.amazon.com/message.jspa?messageID=235204]を参照してコンバート
+  * 一部のコマンドラインツールで秘密鍵が使えないことがあるので[こちら](https://forums.aws.amazon.com/message.jspa?messageID=235204)を参照してコンバート
   * cert-iam.pem(の中身)は作成したIAMユーザのSecurity CredentialsのSiging Certificatesにupload
 ```
 openssl genrsa -out pk-iam.pem 2048
