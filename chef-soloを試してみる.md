@@ -12,6 +12,7 @@ rvm use 1.9.3
 gem install chef --no-rdoc --no-ri
 git clone https://github.com/mechamogera/MyTips.git /tmp/MyTips
 chef-solo -c /tmp/MyTips/chef-test/chef-repo/.chef/solo.rb -j /tmp/MyTips/chef-test/chef-repo/.chef/chef.json
+cp /usr/share/zoneinfo/Japan  /etc/localtime
 ```
 
 ### はまった
