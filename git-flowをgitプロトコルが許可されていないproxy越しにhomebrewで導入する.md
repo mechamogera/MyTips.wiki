@@ -1,4 +1,4 @@
-h2. 導入環境
+## 導入環境
  * osx 10.6.8
  * Homebrew 0.9.2
  * git-flow 0.4.1
@@ -6,7 +6,7 @@ h2. 導入環境
   * http proxy、https proxy有
   * gitプロトコル不可
 
-h3. 手順
+## 手順
  * HTTP_PROXY、HTTPS_PROXYあたりの環境変数設定済
 ```
 $ brew install git-flow
