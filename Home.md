@@ -1,20 +1,3 @@
-Welcome to the MyTips wiki!
-### spork
- * [[spork]]
-
-### guard
- * [[guard]]
-
-### jenkins
- * [[jenkinsプラグイン]]
- * [[Jenkins Tips]]
-
-### chef
- * [[chef soloを試してみる]]
-
-### capystrano 
- * [[capystranoを試してみる]]
-
 ### aws
  * [[EC2とS3をさわってみる]]
  * [[s3cmdとs3syncをさわってみる]]
@@ -26,3 +9,22 @@ Welcome to the MyTips wiki!
  * IAM
   * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
   * [[IAM roleを設定しEC2でS3特定バケットにアクセスできるようにする]]
+
+### capystrano 
+ * [[capystranoを試してみる]]
+
+### chef
+ * [[chef soloを試してみる]]
+
+### git-flow
+ * [[git flowをgitプロトコルが許可されていないproxy越しにhomebrewで導入する]]
+
+### guard
+ * [[guard]]
+
+### jenkins
+ * [[jenkinsプラグイン]]
+ * [[Jenkins Tips]]
+
+### spork
+ * [[spork]]
