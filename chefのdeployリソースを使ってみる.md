@@ -36,3 +36,40 @@
   * 完了したらreleasesからcurrentにシンボルリンクされる
  1. restart
   * レシピのリスタートコマンドに従ってアプリがリスタートされる
+
+デプロイ試作
+```
+%w{sqlite-devel}.each do |package_name|
+  package package_name do
+    action :install
+  end 
+end
+
+directory "/var/hoge" do
+  owner "hoge"
+  group "hoge"
+  action :create
+end
+
+deploy "/var/hoge" do
+  repo "http://hoge/fisheye/git/hoge.git"
+  user "hoge"
+  group "hoge"
+
+  environment "RAILS_ENV" => "development"
+  action :deploy
+  restart_command "touch tmp/restart.txt"
+  
+  symlink_before_migrate "db/development.sqlite3" => "db/development.sqlite3"
+  migrate true
+  migration_command "rake db:migrate"
+  before_migrate do
+    execute "db-migrate" do
+      user "hoge"
+      group "hoge"
+      command "cd #{release_path} && bundle install --path #{File.expand_path("../../shared/vendor/bundle", release_path)}"
+      action :run
+    end 
+  end 
+end
+```
