@@ -15,6 +15,7 @@
 
 ### chef
  * [[chef soloを試してみる]]
+ * [[chefのdeployリソースを使ってみる]]
 
 ### git-flow
  * [[git flowをgitプロトコルが許可されていないproxy越しにhomebrewで導入する]]
