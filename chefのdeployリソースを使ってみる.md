@@ -21,8 +21,8 @@
   * 現在のリリースバージョンへのリンク
   * デプロイプロセスが作成する
 
-## デプロイステップ
- * デプロイはcheckout、migrate、symlink、restartの4つのスッテプを実行する
+## デプロイフェーズ
+ * デプロイはcheckout、migrate、symlink、restartの4つのフェーズを実行する
  
  1. checkout
   * 指定されたリビジョンをSCMリソースを使って取得する。
