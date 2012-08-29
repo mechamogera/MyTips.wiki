@@ -1,4 +1,7 @@
+ * [Providers - Chef - Opscode Open Source Wiki](http://wiki.opscode.com/display/chef/Providers)をもとに自分なりにまとめてみる
+
 ## デプロイ構成
+ * 構成の例
 ```
  [release dir]
  |-- current -> [release dir]/releases/20120829044144
