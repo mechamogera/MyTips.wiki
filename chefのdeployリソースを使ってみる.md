@@ -26,7 +26,7 @@
  
  1. checkout
   * 指定されたリビジョンをSCMリソースを使って取得する。
-  * SCMリソースは取得したコードをshared/cached-copyに配置し、releasesにコピーする
+  * SCMリソースは取得したコードをcached-copyに配置し、releasesにコピーする
  1. migrate
   * migrateが実行されるなら、Chefはデータベース設定ファイルのsharedからreleasesに配置したコードへのシンボルリンクを作成する
   * railsアプリでは、migration_commandは一般的にrake db:migrateに設定される
