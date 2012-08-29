@@ -41,18 +41,21 @@
   * レシピのリスタートコマンドに従ってアプリがリスタートされる
 
 ## Deploy Provider
-Deploy ProviderはTimestamped DeployとDeploy Revisionの2つがある
+ * Deploy ProviderはTimestamped DeployとDeploy Revisionの2つがある
+ * 2つの主な違いはリリースディレクトリの名前が異なることであり、その違いがデプロイの方式に影響する。
 
 ### Timestamped Deploy
- * デフォルトのDeploy Provider
+ * deploy、timestamped_deployリソースで指定(デフォルトのDeploy Provider)
  * リリースディレクトリはYYYYMMDDHHMMSSの形式のタイムスタンプの名前となる
   * リリースディレクトリの例) [deploy root]/releases/20040815162342
  * 毎回デプロイが実施される
 
 ### Deploy Revision
+ * deploy_revision、deploy_branchリソースで指定
  * リリースディレクトリはSCMで使用されたリビジョンIDの名前となる
   * git：SHAチェックサム
   * subverion：リビジョンナンバー
+ * デプロイしようとしているリビジョンのリリースディレクトリが既に存在するとデプロイしない
 
 ## デプロイをやってみる
 ```
