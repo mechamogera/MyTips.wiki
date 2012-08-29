@@ -37,7 +37,7 @@
  1. restart
   * レシピのリスタートコマンドに従ってアプリがリスタートされる
 
-デプロイ試作
+## デプロイをやってみる
 ```
 %w{sqlite-devel}.each do |package_name|
   package package_name do
