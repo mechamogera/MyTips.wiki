@@ -28,8 +28,11 @@
   * 指定されたリビジョンをSCMリソースを使って取得する。
   * SCMリソースは取得したコードをshared/cached-copyに配置し、releasesにコピーする
  1. migrate
-  * migrateが実行されるなら、Chefはデータベース設定ファイルのsharedからreleases/YYYYMMDDHHMMSSへのシンボルリンクを作成する
+  * migrateが実行されるなら、Chefはデータベース設定ファイルのsharedからreleasesに配置したコードへのシンボルリンクを作成する
   * railsアプリでは、migration_commandは一般的にrake db:migrateに設定される
  1. symlink
-  * releasesの
+  * releasesに配置したコードから特定のディレクトリを消してsharedからリンクをはる(デフォルトはlog、tmp/pid、public/system)
+  * ユーザがsharedにリンクするディレクトリを用意する必要がある
+  * 完了したらreleasesからcurrentにシンボルリンクされる
  1. restart
+  * レシピのリスタートコマンドに従ってアプリがリスタートされる
