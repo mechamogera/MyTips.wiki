@@ -40,6 +40,20 @@
  1. restart
   * レシピのリスタートコマンドに従ってアプリがリスタートされる
 
+## Deploy Provider
+Deploy ProviderはTimestamped DeployとDeploy Revisionの2つがある
+
+### Timestamped Deploy
+ * デフォルトのDeploy Provider
+ * リリースディレクトリはYYYYMMDDHHMMSSの形式のタイムスタンプの名前となる
+  * リリースディレクトリの例) [deploy root]/releases/20040815162342
+ * 毎回デプロイが実施される
+
+### Deploy Revision
+ * リリースディレクトリはSCMで使用されたリビジョンIDの名前となる
+  * git：SHAチェックサム
+  * subverion：リビジョンナンバー
+
 ## デプロイをやってみる
 ```
 %w{sqlite-devel}.each do |package_name|
