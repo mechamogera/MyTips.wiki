@@ -67,3 +67,8 @@ s3sync -r --delete hoge [bucket名]:data/
 ```
 s3sync --delete -r [bucket名]:data/hoge /var --exclude='(/\.bundle)|(/vendor/bundle)|(/log/[^/]*\.log)|(/db/[^/]*\.sqlite3)'
 ```
+
+## メモ
+ * s3syncでのユーザ権限について
+  * どうもアップロードしたファイルには、メタ情報としてユーザー、グループのID情報を保持していて、ダウンロード時にアップロード時の状態を再現しようとするみたいである
+  * このためユーザが存在しなかったりするとエラーになる
