@@ -27,5 +27,8 @@
  * [[jenkinsプラグイン]]
  * [[Jenkins Tips]]
 
+### padrino
+ * [[PadrinoでHelloWorldをしてみる]]
+
 ### spork
  * [[spork]]
