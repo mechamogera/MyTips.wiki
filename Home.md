@@ -10,6 +10,15 @@
   * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
   * [[IAM roleを設定しEC2でS3特定バケットにアクセスできるようにする]]
 
+### git-flow
+ * [[git flowをgitプロトコルが許可されていないproxy越しにhomebrewで導入する]]
+
+### jenkins
+ * [[jenkinsプラグイン]]
+ * [[Jenkins Tips]]
+
+## ruby
+
 ### capystrano 
  * [[capystranoを試してみる]]
 
@@ -17,15 +26,8 @@
  * [[chef soloを試してみる]]
  * [[chefのdeployリソースを使ってみる]]
 
-### git-flow
- * [[git flowをgitプロトコルが許可されていないproxy越しにhomebrewで導入する]]
-
 ### guard
  * [[guard]]
-
-### jenkins
- * [[jenkinsプラグイン]]
- * [[Jenkins Tips]]
 
 ### padrino
  * [[PadrinoでHelloWorldをしてみる]]
