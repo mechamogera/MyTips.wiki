@@ -1,3 +1,6 @@
+### action script
+ * [[action scriptでhello world]]
+
 ### aws
  * [[EC2とS3をさわってみる]]
  * [[s3cmdとs3syncをさわってみる]]
