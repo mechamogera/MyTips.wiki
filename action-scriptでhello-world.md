@@ -4,13 +4,13 @@
   * flex sdk 4.6
 
 ## 試した手順
-  1. flex sdkダウンロード
-   * [無償のオープンソースフレームワーク | Adobe Flex](http://www.adobe.com/jp/products/flex.html)からダウンロード
-  1. flex sdk配置
-   * とりあえず/usr/local/libに置いてみた
-   * .bashrcにパスを/usr/local/lib/flex_sdk_4.6/binに通した
-　1. mxmlcの文字化け対応
-   * mxmlcに-Dfile.encoding=UTF8オプション追加
+ 1. flex sdkダウンロード
+  * [無償のオープンソースフレームワーク | Adobe Flex](http://www.adobe.com/jp/products/flex.html)からダウンロード
+ 1. flex sdk配置
+  * とりあえず/usr/local/libに置いてみた
+  * .bashrcにパスを/usr/local/lib/flex_sdk_4.6/binに通した
+ 1. mxmlcの文字化け対応
+  * mxmlcに-Dfile.encoding=UTF8オプション追加
 ```
 $ vi /usr/local/lib/flex_sdk_4.6/bin/mxmlc
 java -Dfile.encoding=UTF8 $VMARGS $D32 $SETUP_SH_VMARGS -jar "$FLEX_HOME/lib/mxmlc.jar" +flexlib="$FLEX_HOME/frameworks" "$@"
