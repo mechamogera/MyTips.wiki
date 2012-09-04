@@ -10,6 +10,7 @@
  * [[RDSのcharacter setをutf8に]]
  * [[AWSコマンドラインツールのプロキシ使用]]
  * IAM
+  * [[EC2上で設定されたIAM RoleのAccessKeyIdとSecretAccessKeyを取得する]]
   * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
   * [[IAM roleを設定しEC2でS3特定バケットにアクセスできるようにする]]
 
