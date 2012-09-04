@@ -10,6 +10,7 @@ $ curl http://169.254.169.254/latest/meta-data/iam/security-credentials/[Role名
   "SecretAccessKey" : "XXXX",
   "Token" : "XXXX",
   "Expiration" : "2012-09-04T14:09:05Z"
+}
 ```
 
 ## 参考サイト
