@@ -25,8 +25,12 @@ secret_access_key: [シークレットアクセスキー]
 # :proxy_uri: http://[ユーザ名]:[パスワード]@[ホスト]:[ポート]
 ```
  * サンプルスクリプト作成
+  * [AWSの簡易S3アップロードRubyスクリプト — Gist](https://gist.github.com/3618389)
+  * [AWSの簡易S3ダウンロードRubyスクリプト — Gist](https://gist.github.com/3301513)
+ * 参照サイト
   * [Module: AWS — Documentation for amazonwebservices/aws-sdk-for-ruby (master)文書](http://rubydoc.info/github/amazonwebservices/aws-sdk-for-ruby/master/AWS)参照
-　* [amazonwebservices/aws-sdk-for-ruby](https://github.com/amazonwebservices/aws-sdk-for-ruby)参照
+  * [amazonwebservices/aws-sdk-for-ruby](https://github.com/amazonwebservices/aws-sdk-for-ruby)参照
+
 
 ## ec2-api-toolsを使ってみる
  * コマンドラインからインスタンス作ったりEBS操作できたりする
