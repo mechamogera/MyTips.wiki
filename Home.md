@@ -1,28 +1,31 @@
 ### action script
  * [[action scriptでhello world]]
 
-### aws
- * [[EC2とS3をさわってみる]]
- * [[CloudWatchをさわってみる]]
- * [[Amazon Linuxにrvmを導入する]]
- * [[CloudFrontについてのメモ]]
- * [[RDSのcharacter setをutf8に]]
- * [[AWSコマンドラインツールのプロキシ使用]]
- * s3
-  * [[EC2とS3をさわってみる]]
-  * [[s3cmdとs3syncをさわってみる]]
-  * [[s3でアクセスログを取得する]]
- * IAM
-  * [[EC2上で設定されたIAM RoleのAccessKeyIdとSecretAccessKeyを取得する]]
-  * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
-  * [[IAM roleを設定しEC2でS3特定バケットにアクセスできるようにする]]
-
 ### git-flow
  * [[git flowをgitプロトコルが許可されていないproxy越しにhomebrewで導入する]]
 
 ### jenkins
  * [[jenkinsプラグイン]]
  * [[Jenkins Tips]]
+
+## aws
+### s3
+ * [[EC2とS3をさわってみる]]
+ * [[s3cmdとs3syncをさわってみる]]
+ * [[s3でアクセスログを取得する]]
+
+### IAM
+ * [[EC2上で設定されたIAM RoleのAccessKeyIdとSecretAccessKeyを取得する]]
+ * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
+ * [[IAM roleを設定しEC2でS3特定バケットにアクセスできるようにする]]
+
+### その他
+ * [[EC2とS3をさわってみる]]
+ * [[CloudWatchをさわってみる]]
+ * [[Amazon Linuxにrvmを導入する]]
+ * [[CloudFrontについてのメモ]]
+ * [[RDSのcharacter setをutf8に]]
+ * [[AWSコマンドラインツールのプロキシ使用]]
 
 ## ruby
 
