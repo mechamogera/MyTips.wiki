@@ -14,17 +14,7 @@ $ curl http://169.254.169.254/latest/meta-data/iam/security-credentials/[EC2に�
 ```
 
 ## Rubyで取得
-```
-require 'uri'
-require 'json'
-require 'net/http'
-
-ROLE_NAME = "hoge"
-ret = Net::HTTP.get(URI.parse("http://169.254.169.254/latest/meta-data/iam/security-credentials/#{ROLE_NAME}"))
-dat = JSON.parse(ret)
-puts dat["AccessKeyId"]
-puts dat["SecretAccessKey"]
-```
+ * [EC2上で設定したroleのAccessKeyを取得するRubyスクリプト — Gist](https://gist.github.com/3629296)
 
 ## 参考サイト
  * [AWS Identity and Access Management - Amazon Elastic Compute Cloud](http://docs.amazonwebservices.com/AWSEC2/latest/UserGuide/UsingIAM.html#UsingIAMrolesWithAmazonEC2Instances)
