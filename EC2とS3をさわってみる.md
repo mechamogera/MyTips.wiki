@@ -18,12 +18,6 @@
 gem install aws-sdk
 ```
  * アクセスキーを確認
- * 設定ファイル作成
-```
-access_key_id: [アクセスキー ID]
-secret_access_key: [シークレットアクセスキー]
-# :proxy_uri: http://[ユーザ名]:[パスワード]@[ホスト]:[ポート]
-```
  * サンプルスクリプト作成
   * [AWSの簡易S3アップロードRubyスクリプト — Gist](https://gist.github.com/3618389)
   * [AWSの簡易S3ダウンロードRubyスクリプト — Gist](https://gist.github.com/3301513)
