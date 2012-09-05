@@ -44,10 +44,7 @@ $ mxmlc Lesson1.as
 <body>
 <OBJECT CLASSID="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" CODEBASE="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=4,0,0,0" WIDTH=600 HEIGHT=600>
 <PARAM NAME=movie VALUE="Lesson1.swf">                                                                                                                      
-<PARAM NAME=bgcolor VALUE=#FFFFFF>
-<PARAM NAME=LOOP VALUE=false>
-<PARAM NAME=quality VALUE=high>
-<EMBED SRC="Lesson1.swf" WIDTH=300 HEIGHT=300 bgcolor=#FFFFFF LOOP=false QUALITY=high PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" TYPE="application/x-shockwave-flash" />
+<EMBED SRC="Lesson1.swf" WIDTH=600 HEIGHT=600 bgcolor=#FFFFFF LOOP=false QUALITY=high PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" TYPE="application/x-shockwave-flash" />
 </OBJECT>
 </body>
 </html>
