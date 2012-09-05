@@ -3,12 +3,15 @@
 
 ### aws
  * [[EC2とS3をさわってみる]]
- * [[s3cmdとs3syncをさわってみる]]
  * [[CloudWatchをさわってみる]]
  * [[Amazon Linuxにrvmを導入する]]
  * [[CloudFrontについてのメモ]]
  * [[RDSのcharacter setをutf8に]]
  * [[AWSコマンドラインツールのプロキシ使用]]
+ * s3
+  * [[EC2とS3をさわってみる]]
+  * [[s3cmdとs3syncをさわってみる]]
+  * [[s3でアクセスログを取得する]]
  * IAM
   * [[EC2上で設定されたIAM RoleのAccessKeyIdとSecretAccessKeyを取得する]]
   * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
