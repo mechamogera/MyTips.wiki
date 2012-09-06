@@ -19,6 +19,7 @@
 
 ### 結果
  * スクリプトそのままだと以下のエラーが発生
+  * bd.draw(loader)をせずにaddChild(loader)だけなら問題なく画像が表示される
 ```
 SecurityError: Error #2122: セキュリティサンドボックス侵害 : BitmapData.draw:file:///hoge/LoadImage.swf は https://example.com/hoge.jpg にアクセスできません。ポリシーファイルが必要ですが、このメディアがロードされたとき、checkPolicyFile フラグが設定されませんでした。
 	at flash.display::BitmapData/draw()
