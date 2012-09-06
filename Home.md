@@ -1,5 +1,5 @@
 ### action script
- * [[action scriptでhello world]]
+ * [[action script3でhello world]]
 
 ### git-flow
  * [[git flowをgitプロトコルが許可されていないproxy越しにhomebrewで導入する]]
