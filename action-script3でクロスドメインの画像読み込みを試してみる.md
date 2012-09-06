@@ -1,4 +1,3 @@
-
 ## 検証手順
 ### 検証用画像配置環境
  * Amazon S3のBucket上に配置
@@ -16,7 +15,7 @@
 ### 検証用スクリプト
  * [action script3でのcrossdomain画像読み込み — Gist](https://gist.github.com/3648563)
   * 画像のURLは上記S3上に配置したjpgを指定
-  * [action script3でhello world]の要領でコンパイル
+  * [[action script3でhello world]]の要領でコンパイル
 
 ### 結果
  * スクリプトそのままだと以下のエラーが発生
