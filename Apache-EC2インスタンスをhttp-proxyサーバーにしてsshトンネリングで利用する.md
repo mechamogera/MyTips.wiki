@@ -17,4 +17,4 @@ $ sudo /etc/init.d/httpd start
 ssh -L 10080:localhost:80 [ec2のDNS名]
 ```
  1. ブラウザの設定
-  * http proxyでlocalhost:10080を利用するように設定
+  * ローカルなマシンのブラウザでhttp proxyでlocalhost:10080を利用するように設定
