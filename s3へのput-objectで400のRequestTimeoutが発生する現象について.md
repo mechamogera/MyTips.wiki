@@ -1,4 +1,4 @@
-## 現象
+## どんな現象か
 
  * AWSのs3へ[put objectのリクエスト](http://docs.amazonwebservices.com/AmazonS3/latest/API/RESTObjectPUT.html)を行った際、以下のエラーレスポンスが返る
   * ステータスコード：400
