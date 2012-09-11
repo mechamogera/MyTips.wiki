@@ -46,15 +46,20 @@ s.write req
 print s.read
 ```
  * rubyスクリプトを実行する
+  * なぜかエラーまで40秒ほどかかっている、仕様変更？
 ```
+$ time ruby upload_s3_socket.rb 
 HTTP/1.1 400 Bad Request
-x-amz-request-id: 77DE2218A1C6579A
-x-amz-id-2: olfndHJMMFZDY4BALZiLpUd0aX8jQljK0y1qj+qkTb89WMQJiDmqYcJRGxCOMPOi
+x-amz-request-id: AF63A65907B601DF
+x-amz-id-2: Hnc0CZvhayWk8JRf3u8LI31/NBgRTq1WanWrY8M3caR8NHdYrHRgO3/eqsglyVdR
 Content-Type: application/xml
-Date: Tue, 11 Sep 2012 12:52:33 GMT
+Date: Tue, 11 Sep 2012 21:48:16 GMT
 Connection: close
 Server: AmazonS3
 
 <?xml version="1.0" encoding="UTF-8"?>
-<Error><Code>RequestTimeout</Code><Message>Your socket connection to the server was not read from or written to within the timeout period. Idle connections will be closed.</Message><RequestId>77DE2218A1C6579A</RequestId><HostId>olfndHJMMFZDY4BALZiLpUd0aX8jQljK0y1qj+qkTb89WMQJiDmqYcJRGxCOMPOi</HostId></Error>
+<Error><Code>RequestTimeout</Code><Message>Your socket connection to the server was not read from or written to within the timeout period. Idle connections will be closed.</Message><RequestId>AF63A65907B601DF</RequestId><HostId>Hnc0CZvhayWk8JRf3u8LI31/NBgRTq1WanWrY8M3caR8NHdYrHRgO3/eqsglyVdR</HostId></Error>
+real	0m40.759s
+user	0m0.005s
+sys	0m0.008s
 ```
