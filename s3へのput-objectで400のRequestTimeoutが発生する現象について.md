@@ -10,7 +10,7 @@
 
 ## どんな時にエラーが発生するか
 
- * Developer Forumに[同現象の書き込み](https://forums.aws.amazon.com/message.jspa?messageID=215367)があり、以下のような記述がある。
+ * Developer Forumに[同現象についての書き込み](https://forums.aws.amazon.com/message.jspa?messageID=215367)があり、以下のような回答がある。
 ```
 Amazon S3 will send that error response after 20 seconds of inactivity. The error indicates that Amazon S3 was attempting to read the request body, but no new data arrived over a period of 20 seconds.
 ```
