@@ -46,7 +46,7 @@ $ sudo /etc/init.d/httpd stop
 ### 実験結果
  * クライアントの出力が以下のようになった
 ```
-[aとbが交互に]
+# aとbが交互に
 a
 b
 a
@@ -58,7 +58,7 @@ b
 "Server broke connection"
 b
 b
-[bが続く]
+# bが続く
 ```
 
 ## 実験2
@@ -74,11 +74,11 @@ $ sudo mv /var/www/html/ping{,.bak}
 ### 実験結果
  * クライアントの出力が以下のようになった
 ```
-[aとbが交互に]
+# aとbが交互に
 a
 b
 a
 b
 b
-[bが続く]
+# bが続く
 ```
