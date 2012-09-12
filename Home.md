@@ -22,6 +22,7 @@
  * [[s3へのput objectで400のRequestTimeoutが発生する現象について]]
 
 ### その他
+ * [[ELBのEC2のOut of Serviceへの移行について調査]]
  * [[EC2とS3をさわってみる]]
  * [[CloudWatchをさわってみる]]
  * [[Amazon Linuxにrvmを導入する]]
