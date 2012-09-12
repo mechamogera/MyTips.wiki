@@ -62,6 +62,10 @@ b
 ```
 
 ## 実験2
+ * ELBに紐付いたEC2インスタンスのhealth checkだけ失敗させてOut of Serviceにする
+  * 結果：サーバーが停止してOut of Serviceと判断されるまでリクエストが飛ぶがhealth check以外は正常なためエラーとならない
+  * 疑問：Out of Serviceと判断される前のセッションは切断される？
+
 ### 前準備
  * 実験1と同じ
 
