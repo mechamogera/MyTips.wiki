@@ -29,7 +29,7 @@
  * [[CloudFrontについてのメモ]]
  * [[RDSのcharacter setをutf8に]]
  * [[AWSコマンドラインツールのプロキシ使用]]
- * [[Apache EC2インスタンスをhttp proxyサーバーにしてsshトンネリングで利用する]]
+ * [[Apache EC2インスタンスでhttp proxyサーバーを利用する]]
 
 ## ruby
 
