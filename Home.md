@@ -21,15 +21,18 @@
  * [[s3でアクセスログを取得する]]
  * [[s3へのput objectで400のRequestTimeoutが発生する現象について]]
 
+### Amazon Linux関係
+ * [[Amazon Linuxにrvmを導入する]]
+ * [[EC2インスタンスでhttp proxyサーバーを利用する]]
+
 ### その他
  * [[ELBのEC2のOut of Serviceへの移行について調査]]
  * [[EC2とS3をさわってみる]]
  * [[CloudWatchをさわってみる]]
- * [[Amazon Linuxにrvmを導入する]]
  * [[CloudFrontについてのメモ]]
  * [[RDSのcharacter setをutf8に]]
  * [[AWSコマンドラインツールのプロキシ使用]]
- * [[EC2インスタンスでhttp proxyサーバーを利用する]]
+
 
 ## ruby
 
