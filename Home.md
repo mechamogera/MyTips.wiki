@@ -21,12 +21,15 @@
  * [[s3でアクセスログを取得する]]
  * [[s3へのput objectで400のRequestTimeoutが発生する現象について]]
 
+### ELB
+ * [[ELBメモ]]
+ * [[ELBのEC2のOut of Serviceへの移行について調査]]
+
 ### Amazon Linux関係
  * [[Amazon Linuxにrvmを導入する]]
  * [[EC2インスタンスでhttp proxyサーバーを利用する]]
 
 ### その他
- * [[ELBのEC2のOut of Serviceへの移行について調査]]
  * [[EC2とS3をさわってみる]]
  * [[CloudWatchをさわってみる]]
  * [[CloudFrontについてのメモ]]
