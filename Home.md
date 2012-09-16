@@ -46,6 +46,7 @@
 ### chef
  * [[chef soloを試してみる]]
  * [[chefのdeployリソースを使ってみる]]
+ * [[chefでプラットフォームごとに処理を変える]]
 
 ### guard
  * [[guard]]
