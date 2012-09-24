@@ -1,4 +1,4 @@
-## ircd起動手順(SSLなし)
+## ircd起動手順(サーバーパスワードあり、SSLなし)
  * ec2インスタンス起動
   * Security Groupで6667番をあけておく
  * ircdサーバーインストール
@@ -75,3 +75,6 @@ $ sudo /etc/init.d/ircd restart
   * flagsはport 6667の上に記述する(下だと効かなくてはまった)
  * LimeChatで接続 => OK
   * Serverの設定でSSL connectionにチェックを入れる
+
+## 参照サイト
+ * [irc, ircd-hybridでパスワード認証とSSL接続 « RUNELEAF_LOG](http://runeleaf.wordpress.com/2011/02/16/irc-ircd-hybrid%E3%81%A7%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E8%AA%8D%E8%A8%BC%E3%81%A8ssl%E6%8E%A5%E7%B6%9A/)
