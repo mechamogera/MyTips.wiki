@@ -29,6 +29,7 @@
 ### Amazon Linux関係
  * [[Amazon Linuxにrvmを導入する]]
  * [[EC2インスタンスでhttp proxyサーバーを利用する]]
+ * [[Amazon LinuxにIRCサーバーを立ててみる]]
 
 ### その他
  * [[EC2とS3をさわってみる]]
