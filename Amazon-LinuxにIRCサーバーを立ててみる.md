@@ -78,3 +78,4 @@ $ sudo /etc/init.d/ircd restart
 
 ## 参照サイト
  * [irc, ircd-hybridでパスワード認証とSSL接続 « RUNELEAF_LOG](http://runeleaf.wordpress.com/2011/02/16/irc-ircd-hybrid%E3%81%A7%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E8%AA%8D%E8%A8%BC%E3%81%A8ssl%E6%8E%A5%E7%B6%9A/)
+ * [G-chan Square - [Linux] CentOS5にyumでircdを入れてみる](http://g-chan.dip.jp/square/archives/2010/09/centos5ircd_1.html)
