@@ -38,6 +38,7 @@
  * [[CloudFrontについてのメモ]]
  * [[RDSのcharacter setをutf8に]]
  * [[AWSコマンドラインツールのプロキシ使用]]
+ * [[VPCとvyattaでiPhoneからWebProxyを使ってみる]]
 
 
 ## ruby
