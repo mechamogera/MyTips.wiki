@@ -1,3 +1,5 @@
+ * iPhoneの3G回線でWebProxyが利用できないのでAWSのVPCとvyattaを使ってVPN接続してWebProxyを利用することを試してみた
+
 ## 実験手順
  1. VPCを作成する
   * VPC with a Single Public Subnet Onlyでデフォルト設定にした
@@ -57,3 +59,8 @@ $ save
   1. iphoneのsafariから適当にwebサイトを見てみる
    * => 閲覧OK
    * => [確認くん(VIA the UGTOP)](http://www.ugtop.com/spill.shtml)で確認すると現在接続されている場所がEIPのアドレスになっている
+
+## 参照サイト
+ * [3G回線向けに圧縮プロキシが提供されてないのってどうして？…ということで、いろいろ試してみた2 - odawaraの「はてな de メモ」](http://d.hatena.ne.jp/odawara/20101213/1292345087)
+ * [Amazon VPCにVyattaを使ってVPN接続をしてみた - まめ畑](http://d.hatena.ne.jp/con_mame/20120520)
+ * [設定２行で Vyatta を Web Proxy Cache として利用する方法 | Terrasense … Sense everything in the world !!](http://terrasense.wordpress.com/2011/03/13/vyattawebproxy/)
