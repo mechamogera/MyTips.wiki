@@ -41,3 +41,17 @@ $ set service webproxy listen-address 10.0.0.10
 $ set service webproxy listen-address 10.0.0.10 disable-transparent
 $ set service webproxy default-port 8080
 ```
+ 1. iphoneからの接続確認
+  1. iphone(iOS 6.0で確認)の「設定」=>「一般」=>「VPN」=>「VPN構成を追加」のPPTPで以下の設定を追加
+   * サーバ：[EIPのアドレス]
+   * アカウント：hoge
+   * パスワード：moge
+   * プロキシ：手動
+   * プロキシのサーバ：10.0.0.10
+   * プロキシのポート：8080
+  1. 「設定」=>「一般」=>「VPN」=>上記で作成した設定をチェックして「VPN」をオンに
+   * => 接続 OK
+   * => 「設定」=>「一般」=>「VPN」=>「状況」を確認するとIPに10.0.0.200が割り振られている
+  1. iphoneのsafariから適当にwebサイトを見てみる
+   * => 閲覧OK
+   * => [確認くん(VIA the UGTOP)](http://www.ugtop.com/spill.shtml)すると現在接続されている場所がEIPのアドレスになっている
