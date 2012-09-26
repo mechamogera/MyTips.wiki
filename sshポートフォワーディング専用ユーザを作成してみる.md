@@ -37,5 +37,5 @@ $ sudo chmod 644 /home/hoge/.bash_profile
  1. hogeユーザでポートフォワーディング => OK
 
 ## 参照サイト
- * [SSH ポートフォワード専用のユーザーを作成する|http://blog.recyclebin.jp/archives/555]
- * [＠IT：特定のコマンドしか実行できないユーザーIDを作成するには|http://www.atmarkit.co.jp/flinux/rensai/linuxtips/363rbashuser.html]
+ * [SSH ポートフォワード専用のユーザーを作成する](http://blog.recyclebin.jp/archives/555)
+ * [＠IT：特定のコマンドしか実行できないユーザーIDを作成するには](http://www.atmarkit.co.jp/flinux/rensai/linuxtips/363rbashuser.html)
