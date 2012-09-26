@@ -40,6 +40,8 @@ $ save
 $ set service webproxy listen-address 10.0.0.10
 $ set service webproxy listen-address 10.0.0.10 disable-transparent
 $ set service webproxy default-port 8080
+$ commit
+$ save
 ```
  1. iphoneからの接続確認
   1. iphone(iOS 6.0で確認)の「設定」=>「一般」=>「VPN」=>「VPN構成を追加」のPPTPで以下の設定を追加
