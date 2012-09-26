@@ -54,4 +54,4 @@ $ set service webproxy default-port 8080
    * => 「設定」=>「一般」=>「VPN」=>「状況」を確認するとIPに10.0.0.200が割り振られている
   1. iphoneのsafariから適当にwebサイトを見てみる
    * => 閲覧OK
-   * => [確認くん(VIA the UGTOP)](http://www.ugtop.com/spill.shtml)すると現在接続されている場所がEIPのアドレスになっている
+   * => [確認くん(VIA the UGTOP)](http://www.ugtop.com/spill.shtml)で確認すると現在接続されている場所がEIPのアドレスになっている
