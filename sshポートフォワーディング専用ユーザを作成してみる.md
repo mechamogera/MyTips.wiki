@@ -34,6 +34,7 @@ $ sudo chown root.root /home/hoge/.bash_profile
 $ sudo chmod 644 /home/hoge/.bash_profile
 ```
  1. ssh用の鍵をとってきてhogeユーザでアクセス => OK
+  * ほとんど何もできない
  1. hogeユーザでポートフォワーディング => OK
 
 ## 参照サイト
