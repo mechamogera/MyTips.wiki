@@ -29,6 +29,9 @@ $ sudo chsh -s /bin/rbash hoge
 $ sudo su - hoge
 $ rm .bash*
 $ exit
-
-
+$ echo 'export PATH=$HOME/bin' | sudo tee /home/hoge/.bash_profile
+$ sudo chown root.root /home/hoge/.bash_profile
+$ sudo chmod 644 /home/hoge/.bash_profile
 ```
+ 1. ssh用の鍵をとってきてhogeユーザでアクセス => OK
+ 1. hogeユーザでポートフォワーディング => OK
