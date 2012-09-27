@@ -6,7 +6,7 @@
 ```
 case node[:platform]
 when "ubuntu"
-when "centos", "redhat"
+when "centos", "redhat", "amazon"
 end
 ```
  * メソッドで判定もできる
