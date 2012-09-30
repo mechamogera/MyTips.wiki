@@ -24,7 +24,7 @@ The provided token has expired.
  * aws-sdkでは以下の通信でRoleのトークンを取得、保持してs3への通信を行う。
   * GET /latest/meta-data/iam/security-credentials/[Role名]
    * [[EC2上で設定されたIAM-RoleのAccessKeyIdとSecretAccessKeyを取得する]]参照
- * このトークンの有効期限が6時間20分くらいに設定されておりそれをこえると通信に失敗する。
+ * このトークンの有効期限をこえると通信に失敗する。
 
 ## aws-sdkの通信内容についての調査
  * 以下のスクリプトで確認した。
