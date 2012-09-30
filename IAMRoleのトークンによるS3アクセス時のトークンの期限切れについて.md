@@ -32,5 +32,5 @@ The provided token has expired.
   1. 以下3.の繰り返し
  * ExpiredTokenエラーについて
   * 2012/09/29 13:54:24(GMT)にスクリプト開始
-　* 取得したExpirationは2012-09-29T20:13:30Z
+  * 取得したExpirationは2012-09-29T20:13:30Z
   * 開始から30分毎にs3からダウロードし19:54:31まで成功、20:24:30にExpiredTokenでエラーとなり以後ずっとエラー
