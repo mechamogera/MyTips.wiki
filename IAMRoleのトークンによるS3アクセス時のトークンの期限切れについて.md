@@ -16,6 +16,10 @@ The provided token has expired.
 ```
  * 本文書はこの現象について調べたことをメモする
 
+### 現象確認環境
+ * ruby 1.9.3p194 (2012-04-20 revision 35410) [x86_64-linux]
+ * aws-sdk (1.6.6)
+
 ## aws-sdkの通信内容について
  * 以下のスクリプトで確認した。
   * [IAM roleトークンによるS3アクセスでの期限切れ確認用スクリプト — Gist](https://gist.github.com/3805631)
