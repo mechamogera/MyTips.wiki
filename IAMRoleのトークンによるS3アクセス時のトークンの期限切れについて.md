@@ -1,0 +1,36 @@
+## S3アクセス時のexpired Tokenエラーについて
+ * EC2インスタンス上でIAM Roleを設定して、以下のようにrubyとaws-sdkを利用してアクセスする。
+```
+s3 = AWS::S3.new(options)
+bucket = s3.buckets[bucket]
+object = bucket.objects[object_key]
+
+while true
+　object.read
+　sleep 60 * 10
+end
+```
+ * そのうち、以下のようなExpiredTokenエラーが発生する
+```
+The provided token has expired.
+```
+ * 本文書はこの現象について調べたことをメモする
+
+## aws-sdkの通信内容について
+ * 以下のスクリプトで確認した。
+  * [IAM roleトークンによるS3アクセスでの期限切れ確認用スクリプト — Gist](https://gist.github.com/3805631)
+ * 以下のような通信(Roleのトークン取得 => トークンを用いたS3からのダウンロード)が行われるようである。
+  1. GET /latest/meta-data/iam/security-credentials/
+   * Role名を取得する
+  1. GET /latest/meta-data/iam/security-credentials/[Role名]
+   * [temporary security credentials情報](http://docs.amazonwebservices.com/AWSEC2/latest/UserGuide/AESDG-chapter-instancedata.html#instancedata-data-categories)を取得する
+   * temporary security credentialsとしてTokenが取得される
+   * temporary security credentialsのExpirationが取得される
+  1. GET /[s3のダウンロード対象のキー]
+   * S3からのファイルダウンロード
+   * X-Amz-Security-Tokenヘッダに2.で取得したTokenの値が使用される
+  1. 以下3.の繰り返し
+ * ExpiredTokenエラーについて
+  * 2012/09/29 13:54:24(GMT)にスクリプト開始
+　* 取得したExpirationは2012-09-29T20:13:30Z
+  * 開始から30分毎にs3からダウロードし19:54:31まで成功、20:24:30にExpiredTokenでエラーとなり以後ずっとエラー
