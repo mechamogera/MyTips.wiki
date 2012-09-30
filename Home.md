@@ -42,6 +42,7 @@
 
 
 ## ruby
+ * [[Rubyでhttp通信内容を確認する]]
 
 ### capystrano 
  * [[capystranoを試してみる]]
