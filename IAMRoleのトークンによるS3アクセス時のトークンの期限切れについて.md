@@ -16,11 +16,17 @@ The provided token has expired.
 ```
  * 本文書はこの現象について調べたことをメモする
 
-### 現象確認環境
+## 現象確認環境
  * ruby 1.9.3p194 (2012-04-20 revision 35410) [x86_64-linux]
  * aws-sdk (1.6.6)
 
-## aws-sdkの通信内容について
+## 原因の考察
+ * aws-sdkでは以下の通信でRoleのトークンを取得、保持してs3への通信を行う。
+  * GET /latest/meta-data/iam/security-credentials/[Role名]
+   * [[EC2上で設定されたIAM-RoleのAccessKeyIdとSecretAccessKeyを取得する]]参照
+ * このトークンの有効期限が6時間20分くらいに設定されておりそれをこえると通信に失敗する。
+
+## aws-sdkの通信内容についての調査
  * 以下のスクリプトで確認した。
   * [IAM roleトークンによるS3アクセスでの期限切れ確認用スクリプト — Gist](https://gist.github.com/3805631)
  * 以下のような通信(Roleのトークン取得 => トークンを用いたS3からのダウンロード)が行われるようである。
