@@ -1,0 +1,50 @@
+h2. 環境
+ * OSX 10.7.5
+ * homebrew 0.9.2
+ * opencv 2.4.2
+ ** brew install opencvで簡単にインストールできた
+
+h2. ソードコード
+ * SOURCE.JPGを実行してみると同じ画像のDST.JPGが出来る
+
+ * test.cpp
+```
+#include <cxcore.h>
+#include <highgui.h>
+
+int main(void)
+{
+  cv::Mat mat = cv::imread("SOURCE.JPG", -1);
+  if(!mat.data)
+  {
+     return-1;
+  }
+  cv::Mat out(mat);
+
+  for(int y = 0; y < mat.rows; y++)
+  {
+     for(int x = 0; x < mat.cols; x++)
+     {
+        CvMat mat_ = mat;
+        CvMat out_ = out;
+        cvSet2D(&out_, y, x, cvGet2D(&mat_, y, x));
+     }
+  }
+  cv::imwrite("DST.JPG", out);
+
+  return 0;
+}
+```
+ * Makefile
+```
+CC = g++                                                                                                                                                                                       
+LDFLAGS  += `pkg-config opencv --libs`
+CFLAGS   += `pkg-config opencv --cflags`
+CXXFLAGS += `pkg-config opencv --cflags`
+
+a.out: test.o
+    $(CC) -o a.out ${LDFLAGS} test.o
+     
+.cpp.o:
+    $(CC) $(CXXFLAGS) -c $<
+```
