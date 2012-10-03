@@ -9,6 +9,9 @@
  * [[jenkinsプラグイン]]
  * [[Jenkins Tips]]
 
+### opencv
+ * [[opencvとc＋＋で画素ごとのアクセスをやってみる]]
+
 ## aws
 ### IAM
  * [[EC2上で設定されたIAM RoleのAccessKeyIdとSecretAccessKeyを取得する]]
