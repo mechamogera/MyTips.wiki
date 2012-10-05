@@ -47,7 +47,7 @@
 
 ## ruby
  * [[Rubyでhttp通信内容を確認する]]
- * [簡単なRuby拡張ライブラリを書いてみた — Gist](https://gist.github.com/3838813)
+ * [C++言語で簡単なRuby拡張ライブラリを書いてみた — Gist](https://gist.github.com/3838813)
 
 ### capystrano 
  * [[capystranoを試してみる]]
