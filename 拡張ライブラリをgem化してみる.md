@@ -43,3 +43,11 @@
  $ rake build
  $ gem install pkg/hoge*
 ```
+ 1. サンプルスクリプトの実行 => OK
+```
+require 'rubygems'
+require 'hoge'
+
+Hello.new.say_hello
+# => hello
+```
