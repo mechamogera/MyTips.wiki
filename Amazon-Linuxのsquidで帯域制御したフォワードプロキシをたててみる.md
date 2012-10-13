@@ -44,8 +44,8 @@ $ sudo diff -U 1 /etc/squid/squid.conf{.org,}
 +auth_param digest nonce_max_duration 30 minutes
 +auth_param digest nonce_max_count 50
 +
-+acl mattarise proxy_auth REQUIRED
-+http_access allow mattarise
++acl proxyauth proxy_auth REQUIRED
++http_access allow proxyauth
 +
 +acl internet src all
 +delay_pools 1
