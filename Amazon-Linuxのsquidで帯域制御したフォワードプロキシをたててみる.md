@@ -14,7 +14,7 @@
 
 ## 実行手順
  1. パッケージインストール
-  * httpdを入れるのはhtpasswdコマンドを利用するため(ただし、digest認証のために平文のファイルを作るため手動で作れば不要かも)
+  * httpdを入れるのはhtpasswdコマンドを利用するため
 ```
 $ sudo yum -y update
 $ sudo yum -y install squid httpd
@@ -39,7 +39,7 @@ $ sudo diff -U 1 /etc/squid/squid.conf{.org,}
 -#
 +auth_param digest program /usr/lib64/squid/digest_pw_auth /etc/squid/passwd
 +auth_param digest children 20 startup=0 idle=1
-+auth_param digest realm Mattari SE
++auth_param digest realm My Proxy
 +auth_param digest nonce_garbage_interval 5 minutes
 +auth_param digest nonce_max_duration 30 minutes
 +auth_param digest nonce_max_count 50
