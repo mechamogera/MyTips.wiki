@@ -12,6 +12,10 @@
 ### opencv
  * [[opencvとc＋＋で画素ごとのアクセスをやってみる]]
 
+### squid
+ * [[Amazon Linuxのsquidで帯域制御したフォワードプロキシをたててみる]]
+ * [[squidで相手先に送信されるプロキシサーバーの情報を隠してみる]]
+
 ## aws
 ### IAM
  * [[EC2上で設定されたIAM RoleのAccessKeyIdとSecretAccessKeyを取得する]]
