@@ -14,6 +14,7 @@
 
 ## 実行手順
  1. パッケージインストール
+  * httpdを入れるのはhtpasswdコマンドを利用するため(ただし、digest認証のために平文のファイルを作るため手動で作れば不要かも)
 ```
 $ sudo yum -y update
 $ sudo yum -y install squid httpd
@@ -21,6 +22,8 @@ $ sudo yum -y install squid httpd
  1. digest認証用のユーザ作成
 ```
 $ sudo htpasswd -bcp /etc/squid/passwd user password
+$ cat /etc/squid/passwd
+user:password
 ```
  1. squid設定
 ```
