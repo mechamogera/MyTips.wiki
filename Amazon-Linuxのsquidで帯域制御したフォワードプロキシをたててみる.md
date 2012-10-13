@@ -4,6 +4,7 @@
 
 ## 構築環境
  * OS：Amazon Linux 64bit
+ * squid：3.1.10-1
  * WebProxyの設定：
   * ポート：8080
   * 認証：digest
