@@ -33,6 +33,7 @@
 ### Amazon Linux関係
  * [[Amazon Linuxにrvmを導入する]]
  * [[EC2インスタンスでhttp proxyサーバーを利用する]]
+ * [[Amazon Linuxのsquidで帯域制御したフォワードプロキシをたててみる]]
  * [[Amazon LinuxにIRCサーバーを立ててみる]]
   * [[sshポートフォワーディング専用ユーザを作成してみる]]
 
