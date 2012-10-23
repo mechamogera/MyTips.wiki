@@ -48,3 +48,27 @@ a.out: test.o
 .cpp.o:
     $(CC) $(CXXFLAGS) -c $<
 ```
+
+h2. 高速化について
+ * 作成中
+ * ループをこんな感じにすれば関数呼び出しのオーバーヘッドがない分早いらしい(実際少し早かった)
+```
+  int cannels = out.channels();
+  int out_step = out.step;
+  int mat_step = mat.step;
+
+  for(int y = 0; y < mat.rows; y++)
+  {
+     for(int x = 0; x < mat.cols; x++)
+     {
+        for (int channel = 0; channel < channels; channel++)
+        {
+           out.data[y * out_step + x + channel] = mat.data[y * mat_step + x + channel];
+        }
+     }
+  }
+```
+
+h2. 参照
+ * [かっしぃのメモ帳: OpenCV2.xのcv::Matから画素を取り出す](http://kassymemo.blogspot.jp/2011/09/opencv2cvmat.html)
+ * [まとめ？ブログ OpenCV 3 -画素アクセス + 高速化-](http://kgxpx834.blog58.fc2.com/blog-entry-14.html)
