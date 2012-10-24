@@ -50,10 +50,9 @@ a.out: test.o
 ```
 
 h2. 高速化について
- * 作成中
  * ループをこんな感じにすれば関数呼び出しのオーバーヘッドがない分早いらしい(実際少し早かった)
 ```
-  int cannels = out.channels();
+  int channels = out.channels();
   int out_step = out.step;
   int mat_step = mat.step;
 
