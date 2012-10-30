@@ -50,6 +50,7 @@
  * [[RDSのcharacter setをutf8に]]
  * [[AWSコマンドラインツールのプロキシ使用]]
  * [[VPCとvyattaでiPhoneからWebProxyを使ってみる]]
+ * [Route53のDynamicDNS設定Rubyスクリプト — Gist](https://gist.github.com/3973319)
 
 
 ## ruby
