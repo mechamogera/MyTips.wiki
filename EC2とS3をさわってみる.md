@@ -53,7 +53,7 @@ export EC2_HOME="/usr/local/Library/LinkedKegs/ec2-api-tools/jars"
 openssl genrsa -out pk-iam.pem 2048
 openssl req -new -key pk-iam.pem -out iam.csr
 openssl x509 -req -in iam.csr -signkey pk-iam.pem -out cert-iam.pem
-openssl pkcs8 -topk8 -inpk-iam.pem -nocrypt > pk-iam2.pem
+openssl pkcs8 -topk8 -in pk-iam.pem -nocrypt > pk-iam2.pem
 mkdir ~/.ec2
 mv pk-iam2.pem ~/.ec2
 mv cert-iam.pem
