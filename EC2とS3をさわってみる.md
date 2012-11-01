@@ -58,5 +58,3 @@ mkdir ~/.ec2
 mv pk-iam2.pem ~/.ec2
 mv cert-iam.pem
 ```
-
-## s3にコマンドラインでアクセスしてみる
