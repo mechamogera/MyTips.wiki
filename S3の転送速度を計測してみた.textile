@@ -1,0 +1,16 @@
+h2. 計測方法、計測環境
+ 
+ * "s3の転送速度計測rubyスクリプト — Gist":https://gist.github.com/4011675 使用
+ ** 1MBのファイルを100回アップロードとダウンロードして平均の転送速度を導出
+
+h2. 計測結果 
+
+h3. アップロード
+
+|_. クライアントの場所|_. US Standard |_. Northern California |_. Oregon|_. Sao Paulo|_. Ireland|_. Singapore|_. Tokyo|
+|鳥取の某PC          |5.65Mbps       |4.04Mbps               |5.67Mbps |2.62Mbps|2.75Mbps|6.49Mbps|20.04Mbps|
+
+h3. ダウンロード
+
+|_. クライアントの場所|_. US Standard |_. Northern California |_. Oregon|_. Sao Paulo|_. Ireland|_. Singapore|_. Tokyo|
+|鳥取の某PC          |4.29Mbps       |4.17Mbps               |5.02Mbps |1.90Mbps|2.06Mbps|3.62Mbps|20.46Mbps|
