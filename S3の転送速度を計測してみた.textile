@@ -13,6 +13,7 @@ h3. アップロード
 |EC2 - Oregon       |6.52Mbps|7.62Mbps|35.88Mbps|2.27Mbps|2.92Mbps|2.81Mbps|6.95Mbps|
 |EC2 - N California |7.77Mbps|7.36Mbps|42.30Mbps|2.48Mbps|3.01Mbps|2.54Mbps|5.19Mbps|
 |EC2 - Ireland      |7.99Mbps|7.56Mbps|4.35Mbps|2.83Mbps|23.59Mbps|2.20Mbps|3.57Mbps|
+|EC2 - Singapore    |2.75Mbps|2.64Mbps|3.30Mbps|1.60Mbps|1.81Mbps|32.14Mbps|8.80Mbps|
 |EC2 - Tokyo        |3.97Mbps       |3.96Mbps        |5.41Mbps |2.12Mbps    |1.95Mbps  |5.74Mbps   |64.58Mbps|
 
         
@@ -24,4 +25,5 @@ h3. ダウンロード
 |EC2 - Oregon       |7.98Mbps|7.90Mbps|59.58Mbps|2.44Mbps|3.64Mbps|2.89Mbps|6.83Mbps|
 |EC2 - N California |9.16Mbps|8.15Mbps|29.71Mbps|2.44Mbps|3.11Mbps|2.84Mbps|4.81Mbps|
 |EC2 - Ireland      |8.47Mbps|7.86Mbps|4.56Mbps|2.24Mbps|16.39Mbps|2.17Mbps|3.80Mbps|
+|EC2 - Singapore    |3.21Mbps|2.99Mbps|3.86Mbps|1.68Mbps|1.88Mbps|32.61Mbps|9.33Mbps|
 |EC2 - Tokyo        |4.32Mbps       |4.24Mbps        |6.22Mbps |1.94Mbps    |2.35Mbps  |7.45Mbps   |69.15Mbps|
