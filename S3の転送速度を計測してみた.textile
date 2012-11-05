@@ -9,10 +9,12 @@ h3. アップロード
 
 |_. クライアントの場所|_. US Standard |_. N California |_. Oregon|_. Sao Paulo|_. Ireland|_. Singapore|_. Tokyo|
 |鳥取の某PC          |5.65Mbps       |4.04Mbps        |5.67Mbps |2.62Mbps    |2.75Mbps  |6.49Mbps   |20.04Mbps|
+|EC2 - N Virginia   |43.42Mbps|24.49Mbps|7.00Mbps|3.53Mbps|5.66Mbps|1.99Mbps|4.32Mbps|
 |EC2 - Tokyo        |3.97Mbps       |3.96Mbps        |5.41Mbps |2.12Mbps    |1.95Mbps  |5.74Mbps   |64.58Mbps|
 
 h3. ダウンロード
 
 |_. クライアントの場所|_. US Standard |_. N California |_. Oregon|_. Sao Paulo|_. Ireland|_. Singapore|_. Tokyo|
 |鳥取の某PC          |4.29Mbps       |4.17Mbps        |5.02Mbps |1.90Mbps    |2.06Mbps  |3.62Mbps   |20.46Mbps|
+|EC2 - N Virginia   |48.44Mbps|22.67Mbps|7.99Mbps|3.74Mbps|7.03Mbps|2.26Mbps|4.94Mbps|
 |EC2 - Tokyo        |4.32Mbps       |4.24Mbps        |6.22Mbps |1.94Mbps    |2.35Mbps  |7.45Mbps   |69.15Mbps|
