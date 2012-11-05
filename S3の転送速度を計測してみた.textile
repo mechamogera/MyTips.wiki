@@ -7,10 +7,12 @@ h2. 計測結果
 
 h3. アップロード
 
-|_. クライアントの場所|_. US Standard |_. Northern California |_. Oregon|_. Sao Paulo|_. Ireland|_. Singapore|_. Tokyo|
-|鳥取の某PC          |5.65Mbps       |4.04Mbps               |5.67Mbps |2.62Mbps|2.75Mbps|6.49Mbps|20.04Mbps|
+|_. クライアントの場所|_. US Standard |_. N California |_. Oregon|_. Sao Paulo|_. Ireland|_. Singapore|_. Tokyo|
+|鳥取の某PC          |5.65Mbps       |4.04Mbps        |5.67Mbps |2.62Mbps    |2.75Mbps  |6.49Mbps   |20.04Mbps|
+|EC2(Tokyo)         |3.97Mbps       |3.96Mbps        |5.41Mbps |2.12Mbps    |1.95Mbps  |5.74Mbps   |64.58Mbps|
 
 h3. ダウンロード
 
-|_. クライアントの場所|_. US Standard |_. Northern California |_. Oregon|_. Sao Paulo|_. Ireland|_. Singapore|_. Tokyo|
-|鳥取の某PC          |4.29Mbps       |4.17Mbps               |5.02Mbps |1.90Mbps|2.06Mbps|3.62Mbps|20.46Mbps|
+|_. クライアントの場所|_. US Standard |_. N California |_. Oregon|_. Sao Paulo|_. Ireland|_. Singapore|_. Tokyo|
+|鳥取の某PC          |4.29Mbps       |4.17Mbps        |5.02Mbps |1.90Mbps    |2.06Mbps  |3.62Mbps   |20.46Mbps|
+|EC2(Tokyo)         |4.32Mbps       |4.24Mbps        |6.22Mbps |1.94Mbps    |2.35Mbps  |7.45Mbps   |69.15Mbps|
