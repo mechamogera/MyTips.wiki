@@ -8,7 +8,8 @@ h2. 計測結果
 h3. アップロード
 
 |_. クライアントの場所|_. S3-USStandard |_. S3-N.California |_. S3-Oregon|_. S3-SaoPaulo|_. S3-Ireland|_. S3-Singapore|_. S3-Tokyo|
-|鳥取の某PC          |5.65Mbps       |4.04Mbps        |5.67Mbps |2.62Mbps    |2.75Mbps  |6.49Mbps   |20.04Mbps|
+|鳥取の某PC          |0.49Mbps       |4.04Mbps        |5.67Mbps |2.62Mbps    |2.75Mbps  |6.49Mbps   |20.04Mbps|
+|鳥取の某PC2         |5.65Mbps       |0.29Mbps        |0.37Mbps |0.28Mbps    |0.51Mbps  |0.58Mbps   |0.47Mbps|
 |EC2-N.Virginia   |43.42Mbps|24.49Mbps|7.00Mbps|3.53Mbps|5.66Mbps|1.99Mbps|4.32Mbps|
 |EC2-N.California |7.77Mbps|7.36Mbps|42.30Mbps|2.48Mbps|3.01Mbps|2.54Mbps|5.19Mbps|
 |EC2-Oregon       |6.52Mbps|7.62Mbps|35.88Mbps|2.27Mbps|2.92Mbps|2.81Mbps|6.95Mbps|
@@ -22,6 +23,7 @@ h3. ダウンロード
 
 |_. クライアントの場所|_. S3-USStandard |_. S3-N.California |_. S3-Oregon|_. S3-SaoPaulo|_. S3-Ireland|_. S3-Singapore|_. S3-Tokyo|
 |鳥取の某PC          |4.29Mbps       |4.17Mbps        |5.02Mbps |1.90Mbps    |2.06Mbps  |3.62Mbps   |20.46Mbps|
+|鳥取の某PC2         |1.20Mbps       |0.91Mbps        |1.36Mbps |0.83Mbps    |1.18Mbps  |1.45Mbps   |2.12Mbps|
 |EC2-N.Virginia   |48.44Mbps|22.67Mbps|7.99Mbps|3.74Mbps|7.03Mbps|2.26Mbps|4.94Mbps|
 |EC2-N.California |9.16Mbps|8.15Mbps|29.71Mbps|2.44Mbps|3.11Mbps|2.84Mbps|4.81Mbps|
 |EC2-Oregon       |7.98Mbps|7.90Mbps|59.58Mbps|2.44Mbps|3.64Mbps|2.89Mbps|6.83Mbps|
