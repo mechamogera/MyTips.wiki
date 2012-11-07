@@ -21,7 +21,7 @@ $ sudo /etc/init.d/httpd start
   * EC2インスタンス1と同様に準備
   * ただし、httpdファイルは以下のように配置
 ```
-$ echo a | sudo tee /var/www/html/index.html
+$ echo b | sudo tee /var/www/html/index.html
 $ sudo touch /var/www/html/ping
 ```
  * ELBを作成して作成したインスタンスを紐付け
