@@ -91,6 +91,10 @@ b
 
 ## 実験3：Out Of Service移行時のコネクションについて調査
 
+ * ELBからインスタンスを外した場合に存在するコネクションがどうなるか調べる
+  * 結果：ELBからインスタンスを外す際にコネクションは切断されるようである
+  * 参考：[AWS Developer Forums: Existing connections dropped rudely ...](https://forums.aws.amazon.com/message.jspa?messageID=226323)
+
 ### 前準備
  * EC2インスタンス1準備(Amazon Linux)
   * [ELBのOutOfService時のセッション確認用 — Gist](https://gist.github.com/4028794)を使用
