@@ -24,6 +24,7 @@ $ sudo /etc/init.d/httpd start
 $ echo a | sudo tee /var/www/html/index.html
 $ sudo touch /var/www/html/ping
 ```
+ * ELBを作成して作成したインスタンスを紐付け
 
 ### 実験手順
  * クライアントから以下のrubyスクリプトを実施
@@ -87,3 +88,32 @@ b
 b
 # bが続く
 ```
+
+## 実験3：Out Of Service移行時のコネクションについて調査
+
+### 前準備
+ * EC2インスタンス1準備(Amazon Linux)
+  * [ELBのOutOfService時のセッション確認用 — Gist](https://gist.github.com/4028794)を使用
+  * ポート番号8080で/test(50秒待って200返す)、/ping(server.ymlの設定に従って200 or 503を返す)
+```
+sudo yum update -y
+sudo yum install -y git
+git clone git://gist.github.com/4028794.git
+cd 4028794
+ruby server.rb
+```
+ * ELBを作成する
+  * ELB:80 => EC2:8080にリクエストを送るようにする
+  * HealthCheckは/pingに対して行う
+
+### 実験手順
+ * クライアントで連続アクセスを実施する
+```
+git clone git://gist.github.com/4028794.git
+cd 4028794
+ruby client.rb
+```
+ * ELBのインスタンスを外す、もしくはhealthCheckのみを失敗するようにする
+
+### 実験結果
+ * クライアントからのリクエスト中にELBからインスタンスを外すといつまで待ってもクライアントにレスポンスが返ってこない
