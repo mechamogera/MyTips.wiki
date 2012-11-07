@@ -44,6 +44,10 @@
  * [[Amazon LinuxにIRCサーバーを立ててみる]]
   * [[sshポートフォワーディング専用ユーザを作成してみる]]
 
+### VPC
+ * [[VPCをさわってみる]]
+ * [[VPCとvyattaでiPhoneからWebProxyを使ってみる]]
+
 ### その他
  * [[EC2とS3をさわってみる]]
  * [[CloudWatchをさわってみる]]
