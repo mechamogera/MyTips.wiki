@@ -1,6 +1,7 @@
 ## 実験1：ELBに紐付いたEC2インスタンスのサーバーを停止させてOut of Serviceにする
  * ELBに紐付いたEC2インスタンスのサーバーを停止させてOut of Serviceにする
-  * 結果：サーバーが停止してOut of Serviceと判断されるまでリクエストが飛んでエラーとなる期間がある
+  * 結果：生きてるインスタンスにリクエストがいくようになる
+   * 間違いみたい =>：サーバーが停止してOut of Serviceと判断されるまでリクエストが飛んでエラーとなる期間がある
 
 ### 前準備
  * EC2インスタンス1準備(Amazon Linux)
@@ -45,8 +46,13 @@ end
 $ sudo /etc/init.d/httpd stop
 ```
 
+ * EC2インスタンス1でhttpdをgracefulで停止
+```
+$ sudo apachectl graceful-stop
+```
+
 ### 実験結果
- * クライアントの出力が以下のようになった
+ * httpdを落とした場合クライアントの出力が以下のようになった
 ```
 # aとbが交互に
 a
@@ -58,6 +64,18 @@ b
 "Server broke connection"
 b
 "Server broke connection"
+b
+b
+# bが続く
+```
+
+ * httpdをgracefulに停止した場合クライアントの出力が以下のようになった
+```
+# aとbが交互に
+a
+b
+a
+b
 b
 b
 # bが続く
