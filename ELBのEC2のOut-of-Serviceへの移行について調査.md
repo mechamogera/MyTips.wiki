@@ -110,6 +110,62 @@ $ curl http://[ELBのドメイン名]/index.html
 ### 実験結果
  * curlでは取得した結果がbとなる、失敗はしない
 
+## 実験1-3：ELBに紐付いたEC2インスタンスのサーバーをgracefulで停止させた場合の存在するコネクションの挙動確認
+ * EC2インスタンスがIn Service状態でApacheが停止した時に存在したコネクションの挙動を調べる
+  * 結果：In Service状態であるうちはコネクションは維持される
+
+### 前準備
+ * EC2インスタンス1準備(Amazon Linux)
+  * httpd導入
+```
+$ sudo yum install -y httpd
+```
+  * httpdのcgiの設定
+```
+$ sudo vi /etc/httpd/conf/httpd.conf
+AddHandler cgi-script .cgi # <= コメント外す
+...
+<Directory "/var/www/cgi-bin">
+    Options +ExecCGI # <= 追加
+```
+  * cgiの作成
+```
+$ sudo vi /var/www/cgi-bin/test.cgi
+#!/usr/bin/ruby
+print "Content-type: text/html\n\n"
+
+print "a"
+$ sudo chmod 777 /var/www/cgi-bin/test.cgi
+```
+  * httpd起動
+```
+$ sudo /etc/init.d/httpd start
+```
+ * EC2インスタンス2準備(Amazon Linux)
+  * インスタンス1と同じように設定、ただしcgiは以下の内容にする
+```
+#!/usr/bin/ruby
+print "Content-type: text/html\n\n"
+
+sleep 50
+print "b"
+```
+ * ELBに作成したインスタンスを紐付ける
+  * HealthCheckはOut of Serviceまでの時間が長くなるようにしておく
+
+### 実験手順
+ * 以下のようにリクエストを送る
+```
+$ curl http://[ELBのドメイン名]/cgi-bin/test.cgi
+```
+ * レスポンスを待つようになったらインスタンス2のhttpdをgracefulに停止する
+```
+$ sudo apachectl graceful-stop
+```
+
+### 実験結果
+ * curlの結果はbが返ってくる
+
 ## 実験2：ELBに紐付いたEC2インスタンスのhealth checkだけ失敗させてOut of Serviceにする
  * ELBに紐付いたEC2インスタンスのhealth checkだけ失敗させてOut of Serviceにする
   * 結果：サーバーが停止してOut of Serviceと判断されるまでリクエストが飛ぶがhealth check以外は正常なためエラーとならない
