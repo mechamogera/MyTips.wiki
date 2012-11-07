@@ -34,7 +34,7 @@ require 'rest-client'
 
 while true
   begin
-    res = RestClient.get( 'http://testELB-181078839.ap-northeast-1.elb.amazonaws.com/index.html' )
+    res = RestClient.get( 'http://[ELBのドメイン名]/index.html' )
     puts res.body
   rescue => e
     p e.message
@@ -46,7 +46,7 @@ end
 $ sudo /etc/init.d/httpd stop
 ```
 
- * EC2インスタンス1でhttpdをgracefulで停止
+ * もしくは、EC2インスタンス1でhttpdをgracefulで停止
 ```
 $ sudo apachectl graceful-stop
 ```
@@ -80,6 +80,26 @@ b
 b
 # bが続く
 ```
+
+## 実験1-2：ELBに紐付いたEC2インスタンスのサーバーをgracefulで停止させてOut of Serviceにした場合の挙動確認
+ * EC2インスタンスがIn Service状態でApacheが停止している場合の挙動を調べる
+  * 結果：コネクションがはれない場合は生きているインスタンスに自動的にリクエストを送るようである
+
+### 前準備
+ * 実験1と同じ、ただし、ELBのヘルスチェック間隔、回数を長めにとっておく
+
+### 実験手順
+ * EC2インスタンス1でhttpdをgracefulで停止
+```
+$ sudo apachectl graceful-stop
+```
+ * EC2インスタンス1がIn Service状態の場合に任意のタイミングでELBにアクセスしてみる
+```
+$ curl http://[ELBのドメイン名]/index.html
+```
+
+### 実験結果
+ * curlでは取得した結果がbとなる、失敗はしない
 
 ## 実験2：ELBに紐付いたEC2インスタンスのhealth checkだけ失敗させてOut of Serviceにする
  * ELBに紐付いたEC2インスタンスのhealth checkだけ失敗させてOut of Serviceにする
