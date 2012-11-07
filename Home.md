@@ -34,6 +34,7 @@
  * [[S3の転送速度を計測してみた]]
 
 ### ELB
+ * [[ELBとAutoScalingをさわってみる]]
  * [[ELBメモ]]
  * [[ELBのEC2のOut of Serviceへの移行について調査]]
 
