@@ -89,10 +89,11 @@ b
 # bが続く
 ```
 
-## 実験3：Out Of Service移行時のコネクションについて調査
+## 実験3：インスタンスが1台だけの時のOut Of Service移行時のコネクションについて調査
 
  * ELBからインスタンスを外した場合に存在するコネクションがどうなるか調べる
   * 結果：ELBからインスタンスを外す際にコネクションは切断されるようである
+  * 疑問：EC2インスタンスが2つある時は？
   * 参考：[AWS Developer Forums: Existing connections dropped rudely ...](https://forums.aws.amazon.com/message.jspa?messageID=226323)
 
 ### 前準備
