@@ -2,6 +2,8 @@
 
 一般的には図の左側の構成なのを右側の構成にしたくて試していたが、ELBにアクセスしてもタイムアウトしてアクセスできなかった。
 最終的にはELBを適切に設定することでアクセス可能だった。
+ * Public Subnet：Internet GatewayへのルートがあるSubnet
+ * Private Sunet：Internet GatewayへのルートがないSubnet
 
 ## 参照
  * ここの手順でできた。
