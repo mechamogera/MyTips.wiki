@@ -48,6 +48,7 @@
 ### VPC
  * [[VPCをさわってみる]]
  * [[VPCとvyattaでiPhoneからWebProxyを使ってみる]]
+ * [[VPCでELBにPrivate SubnetのEC2インスタンスを紐付ける]]
 
 ### その他
  * [[EC2とS3をさわってみる]]
