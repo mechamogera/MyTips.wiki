@@ -33,7 +33,7 @@ cmd="/bin/sed s/example\.org/ec2-XXX.XXX.XXX.XXX\.ap-northeast-1\.compute\.amazo
   * 実際に存在するサーバーが返すレスポンスが表示される
   * レスポンスの中身のホスト名が書き換えられている
 
-### 実行手順(mod_proxy_html利用)
+## 実行手順(mod_proxy_html利用)
  1. Apacheとmod_proxy_htmlインストール
 ```
 $ sudo yum install -y httpd  mod_proxy_html
