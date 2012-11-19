@@ -44,7 +44,7 @@ $ sudo yum install -y httpd  mod_proxy_html
   RewriteEngine on
   RewriteRule ^(.*) http://example.com$1 [P,L]
   ProxyPassReverse / http://example.com/
-  ProxyHTMLURLMap http://example.com/ /
+  ProxyHTMLURLMap http://example.com/ / [R,x,l,e,c]
 
   <Proxy *>
     Order allow,deny
@@ -52,7 +52,7 @@ $ sudo yum install -y httpd  mod_proxy_html
   </Proxy>
 </VirtualHost>
 ```
- 1. その後の手順は実行手順(mod_ext_filter利用)と同じだがうまく行ってない感じ、、、
+ 1. その後の手順は実行手順(mod_ext_filter利用)と同じ
   * javascriptの中は書き換えられない？(未確認)
 
 ## 参照サイト
