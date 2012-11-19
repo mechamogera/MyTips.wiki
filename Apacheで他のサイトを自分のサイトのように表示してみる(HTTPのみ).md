@@ -56,5 +56,21 @@ $ sudo yum install -y httpd  mod_proxy_html
  1. その後の手順は実行手順(mod_ext_filter利用)と同じ
   * javascriptの中は書き換えられない？(未確認)
 
+## client -> http -> proxy -> https -> serverアクセス
+ * mod_sslをインストールしておいて、以下のような設定
+```
+<VirtualHost *:80>
+  RewriteEngine On
+  SSLProxyEngine on
+
+  RewriteRule ^(.*)$ https://example.com$1 [P,L]
+
+  <Proxy *>
+    Order allow,deny
+    Allow from all
+  </Proxy>
+</VirtualHost>
+```
+
 ## 参照サイト
  * [長月の夜 | mod_proxy_html](http://shinshu.fm/MHz/78.55/archives/0000128689.html)
