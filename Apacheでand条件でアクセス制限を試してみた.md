@@ -1,7 +1,7 @@
 SetEnvIFを用いてAND条件でApacheのアクセス制限をしてみた
 
 ## 確認環境
- * aws ec2インスタンス
+ * AWS EC2インスタンス(Amazon Linux 64bit)
  * httpd.x86_64 2.2.23-1.25.amzn1
 
 ## 確認手順
