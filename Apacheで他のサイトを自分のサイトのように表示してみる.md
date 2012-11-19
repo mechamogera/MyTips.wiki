@@ -1,7 +1,7 @@
 Apacheで他のHTTPサイトを自分のサイトのように表示してみた
 
 ## 実行環境
- * AWS EC2インスタンス
+ * AWS EC2インスタンス(Amazon Linux 64bit)
  * httpd.x86_64 2.2.23-1.25.amzn1
 
 ## 実行手順(mod_ext_filter利用)
