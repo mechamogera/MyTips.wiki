@@ -41,10 +41,11 @@ $ sudo yum install -y httpd  mod_proxy_html
  1. /etc/httpd/conf.d/test.confを以下のように設定
 ```
 <VirtualHost *:80>
-  RewriteEngine on
+  RewriteEngine On
+  ProxyHTMLEnable On
   RewriteRule ^(.*) http://example.com$1 [P,L]
   ProxyPassReverse / http://example.com/
-  ProxyHTMLURLMap http://example.com/ / [R,x,l,e,c]
+  ProxyHTMLURLMap http://example¥.com/ / [R,x,l,e,c]
 
   <Proxy *>
     Order allow,deny
