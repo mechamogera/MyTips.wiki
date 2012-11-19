@@ -15,7 +15,7 @@ $ sudo echo "<h1>hoge</h1>" > /var/www/html/test.html
 $ sudo echo "<h1>hoge</h1>" > /var/www/html/test2.html
 ```
  1. Apacheアクセス制限設定
-  * /etc/httpd/conf.d/test.confを以下のように編集
+  * /etc/httpd/conf.d/test.confを以下のように編集(/test.htmlへのアクセスでacceptヘッダにtext/htmlが含まれる場合はアクセス許可)
 ```
 SetEnvIF Request_URI "^/test.html" ok_path
 SetEnvIF Accept "text/html" ok
