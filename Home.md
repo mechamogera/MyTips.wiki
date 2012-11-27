@@ -56,6 +56,7 @@
 
 ### その他
  * [[EC2とS3をさわってみる]]
+ * [[EBSをEC2にマウントしてみる]]
  * [[CloudWatchをさわってみる]]
  * [[CloudFrontについてのメモ]]
  * [[RDSのcharacter setをutf8に]]
