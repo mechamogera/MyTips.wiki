@@ -49,6 +49,11 @@
  * [[Amazon LinuxにIRCサーバーを立ててみる]]
   * [[sshポートフォワーディング専用ユーザを作成してみる]]
 
+### EBS
+ * [[EBSをEC2にマウントしてみる]]
+ * [[マウントしたEBSにmysqlのデータを置いてみる]]
+ * [EBSボリュームのスナップショットを作成するrubyスクリプト — Gist](https://gist.github.com/4248981)
+
 ### VPC
  * [[VPCをさわってみる]]
  * [[VPCとvyattaでiPhoneからWebProxyを使ってみる]]
@@ -56,7 +61,6 @@
 
 ### その他
  * [[EC2とS3をさわってみる]]
- * [[EBSをEC2にマウントしてみる]]
  * [[CloudWatchをさわってみる]]
  * [[CloudFrontについてのメモ]]
  * [[RDSのcharacter setをutf8に]]
