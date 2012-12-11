@@ -12,7 +12,11 @@
   * [EBSをEC2にマウントしてみる]の手順で実施
  1. mysqlインストール
 ```
-sudo yum install mysql mysql-server -y
+ $ sudo yum install mysql mysql-server -y
+```
+ 1. データの移動
+```
+ $ sudo cp -prf /var/lib/mysql /ebs
 ```
  1. mysql設定
 ```
@@ -39,3 +43,7 @@ sudo yum install mysql mysql-server -y
 ```
  $ mysql
 ```
+
+## 参照サイト
+ * [EZ-NET： Linux の使い方: MySQL のデータベース保存先を変更する (CentOS 5.4)](http://network.station.ez-net.jp/os/linux/db/mysql/datadir/centos/5.4.asp)
+ * [「Can't connect to local MySQL server through socket」エラーについて](http://www.hi-ho.ne.jp/tsumiki/book_sup2.html)
