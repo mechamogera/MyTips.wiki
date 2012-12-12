@@ -3,7 +3,7 @@
  1. EBSを作成し、EC2の/dev/sdfにアタッチする
  1. EC2でマウントする
 ```
-$ sudo mkfs -t ext3 /dev/sdf
+$ sudo mkfs -t ext4 /dev/sdf
 $ sudo mkdir /ebs
 $ sudo mount /dev/sdf /ebs
 ```
@@ -11,7 +11,7 @@ $ sudo mount /dev/sdf /ebs
 ```
 $ sudo vi /etc/fstab
 # 以下を追加
-/dev/sdf    /sdf        ext3    defaults        0   0
+/dev/sdf    /ebs        ext4    defaults        0   0
 ```
 
 ## 参照サイト
