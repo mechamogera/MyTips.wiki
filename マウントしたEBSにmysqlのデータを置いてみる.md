@@ -9,7 +9,7 @@
  $ sudo yum update -y
 ```
  1. EBSボリューム作成とマウント
-  * [EBSをEC2にマウントしてみる]の手順で実施
+  * [[EBSをEC2にマウントしてみる]]の手順で実施
  1. mysqlインストール
 ```
  $ sudo yum install mysql mysql-server -y
