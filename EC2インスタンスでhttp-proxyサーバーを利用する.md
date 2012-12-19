@@ -49,7 +49,7 @@ ProxyRequests On
     AuthType digest
     AuthName "private"
     AuthUserFile /var/www/secure/.htdigest
-    Require [ユーザ名]
+    Require valid-user
   </Proxy>
 
 </IfModule>
