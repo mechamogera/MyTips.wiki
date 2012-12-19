@@ -32,8 +32,8 @@ $ htdigest -c .htdigest private [ユーザ名]
 Adding password for [ユーザ名] in realm private.
 New password: ****
 Re-type new password: ****
-$ mkdir /var/www/secure
-$ mv .htdigest /var/www/secure
+$ sudo mkdir /var/www/secure
+$ sudo mv .htdigest /var/www/secure
 ```
 1. httpd.conf修正、再起動
  * /etc/httpd/conf/httpd.confを以下のように設定
@@ -50,7 +50,7 @@ ProxyRequests On
     AuthType digest
     AuthName "private"
     AuthUserFile /var/www/secure/.htdigest
-    Require valid-user
+    Require [ユーザ名]
   </Proxy>
 
 </IfModule>
