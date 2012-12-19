@@ -45,7 +45,6 @@ ProxyRequests On
     Order deny,allow
     Deny from all
     Allow from all
-    Allow from .example.com
 
     AuthType digest
     AuthName "private"
