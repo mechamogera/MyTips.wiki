@@ -62,6 +62,36 @@ $ sudo /etc/init.d/httpd restart
  * ローカルマシンのブラウザでhttp proxyで[ec2インスタンスのDNS名]:80を利用するように設定
   * ユーザ名とパスワードを聞かれたら設定した値を入力 => OK
 
+## 特定のIPからのアクセスはdigest認証が必要無いようにしてみる
+1. httpd.conf修正、再起動
+ * /etc/httpd/conf/httpd.confを以下のように設定
+```
+<IfModule mod_proxy.c>
+ProxyRequests On
+
+  <Proxy *>
+    Order deny,allow
+    Deny from all
+    Allow from [許可したいIP]
+    Satisfy Any
+
+    AuthType digest
+    AuthName "private"
+    AuthUserFile /var/www/secure/.htdigest
+    Require valid-user
+  </Proxy>
+
+</IfModule>
+```
+ * httpd再起動
+```
+$ sudo /etc/init.d/httpd restart
+```
+1. プラウザアクセス
+ * 許可したいIPからのアクセス => 認証を求められない
+ * Allow from [許可したいIP]を削除した状態 => 認証を求められる
+
 ### 参照サイト
  * [Apache proxyの設定 - nabeの雑記帳](http://nabe.blog.abk.nu/0242)
  * [Apache2/B.基本認証とダイジェスト認証 - Ground-SunLight](http://www.y2sunlight.com/ground/?Apache2%2FB.%B4%F0%CB%DC%C7%A7%BE%DA%A4%C8%A5%C0%A5%A4%A5%B8%A5%A7%A5%B9%A5%C8%C7%A7%BE%DA)
+ * [nekobara カルゴルニア・ジョン: Apacheのリバースプロキシーでの基本認証](http://www.ishihara.ne.jp/blog/archives/2009/12/apache.html)
