@@ -62,6 +62,12 @@ $ sudo /etc/init.d/httpd restart
  * ローカルマシンのブラウザでhttp proxyで[ec2インスタンスのDNS名]:80を利用するように設定
   * ユーザ名とパスワードを聞かれたら設定した値を入力 => OK
 
+1. curlでの確認
+ * 以下のようにして確認君のページにアクセスしてみる => OK
+```
+curl --proxy http://[ec2のdns名]:80 --proxy-digest --proxy-user [ユーザ名]:[パスワード] http://www.ugtop.com/spill.shtmt.html
+```
+
 ## 特定のIPからのアクセスはdigest認証が必要無いようにしてみる
 1. httpd.conf修正、再起動
  * /etc/httpd/conf/httpd.confを以下のように設定
