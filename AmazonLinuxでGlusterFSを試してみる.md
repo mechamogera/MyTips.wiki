@@ -33,7 +33,7 @@ gluster> volume start test-volume
  1. マウント(EC2 Instance1と2で実行)
 ```
 $ sudo mkdir /media/gluster0
-$ sudo mount -t glusterfs [自分自身のDNS名]:/test-volume /media/gluster0
+$ sudo mount -t glusterfs localhost:/test-volume /media/gluster0
 $ df
 # => マウントを確認
 ```
