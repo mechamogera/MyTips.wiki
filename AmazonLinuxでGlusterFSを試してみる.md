@@ -16,8 +16,8 @@
 ```
 $ sudo yum update -y
 $ sudo yum install --enablerepo=epel glusterfs glusterfs-server
-$ sudo service glusterfsd start
-$ sudo chkconfig glusterfsd on
+$ sudo service glusterd start
+$ sudo chkconfig glusterd on
 ```
  1. peerの設定(EC2 Instance1と2で実行)
 ```
