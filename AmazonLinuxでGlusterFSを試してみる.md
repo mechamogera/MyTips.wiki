@@ -1,6 +1,6 @@
 ## 背景
  * ストレージサービスを冗長化したい
- * [CDP:NFS Sharingパターン - AWS-CloudDesignPattern|http://aws.clouddesignpattern.org/index.php/CDP:NFS_Sharing%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3]でNFSサーバーのSPOF防止でGlusterFSが紹介されている
+ * [CDP:NFS Sharingパターン - AWS-CloudDesignPattern](http://aws.clouddesignpattern.org/index.php/CDP:NFS_Sharing%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3)でNFSサーバーのSPOF防止でGlusterFSが紹介されている
  * drbdとか面倒くさそう、とりあえずGlusterFSにさわってみたい
 
 ## 環境
@@ -50,3 +50,4 @@ $ sudo ls /media/gluster0
 ## 参考サイト
  * [Silicon Valley Life: AWSでGlusterを動かす](http://blog.kwbt.org/2012/11/awsgluster.html)
  * [GlusterFSのインストール（RPM系ディストリビューション） — GlusterFS Document v3.1 documentation](http://dai_yamashita.bitbucket.org/glusterfs_ja/Installing_GlusterFS_on_Red_Hat_Package_Manager_RPM_Distributions.html)
+ * [株式会社HPCソリューションズ　～　レビュー GlusterFSの概要と導入手順について GlusterFS rdma](http://www.hpc-sol.co.jp/support/20121115_glusterfs_howto_install.html)
