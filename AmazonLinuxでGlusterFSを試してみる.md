@@ -29,6 +29,8 @@ gluster> peer probe [もう一方のec2インスタンスのDNS名]
 $ sudo gluster
 gluster> volume create test-volume replica 2 transport tcp [EC2 Instance1のDNS名]:/media/ephemeral0 [EC2 Instance2のDNS名]:/media/ephemeral0
 gluster> volume start test-volume
+gluster> volume info test-volume
+# => 状態確認
 ```
  1. マウント(EC2 Instance1と2で実行)
 ```
