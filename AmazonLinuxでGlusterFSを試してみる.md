@@ -36,6 +36,7 @@ $ sudo mkdir /media/gluster0
 $ sudo mount -t glusterfs localhost:/test-volume /media/gluster0
 $ df
 # => マウントを確認
+$ echo 'localhost:/test-volume  /media/gluster0 glusterfs       defaults        0       0' | sudo tee -a /etc/fstab
 ```
  1. ファイル確認
 ```
