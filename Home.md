@@ -67,7 +67,7 @@
  * [[AWSコマンドラインツールのプロキシ使用]]
  * [[VPCとvyattaでiPhoneからWebProxyを使ってみる]]
  * [Route53のDynamicDNS設定Rubyスクリプト — Gist](https://gist.github.com/3973319)
-
+ * [[AmazonLinuxでGlusterFSを試してみる]]
 
 ## ruby
  * [[Rubyでhttp通信内容を確認する]]
