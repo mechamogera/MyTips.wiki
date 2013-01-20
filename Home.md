@@ -68,6 +68,7 @@
  * [[VPCとvyattaでiPhoneからWebProxyを使ってみる]]
  * [Route53のDynamicDNS設定Rubyスクリプト — Gist](https://gist.github.com/3973319)
  * [[AmazonLinuxでGlusterFSを試してみる]]
+ * [[AWS上のpostfixでメールを受信してみる]]
 
 ## ruby
  * [[Rubyでhttp通信内容を確認する]]
