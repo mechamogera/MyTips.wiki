@@ -123,6 +123,29 @@ $ su - test
  * gmailからtest@mail.example.comにメールを送信してみる 
   * => 受信OK(/home/test/Maildir/newの中にメールに対応するファイルが作成されている)
 
+1. 特定のアドレス当てのメールを1つのアカウントで受け取るように設定
+```
+$ sudo cp /etc/postfix/main.cf{,.bak}
+$ sudo vi /etc/postfix/main.cf
+$ sudo diff -u  /etc/postfix/main.cf{.bak,}
+--- /etc/postfix/main.cf.bak	2013-01-21 08:36:10.046499956 +0000
++++ /etc/postfix/main.cf	2013-01-21 08:37:51.630390403 +0000
+@@ -386,7 +386,7 @@
+ # "postfix reload" to eliminate the delay.
+ #
+ #alias_maps = dbm:/etc/aliases
+-alias_maps = hash:/etc/aliases
++alias_maps = hash:/etc/aliases,regexp:/etc/postfix/aliases.reg
+ #alias_maps = hash:/etc/aliases, nis:mail.aliases
+ #alias_maps = netinfo:/aliases
+$ sudo vi /etc/postfix/aliases.reg
+$ sudo cat /etc/postfix/aliases.reg
+/^test-[^@]+(@.*)?$/ test
+$ sudo /etc/init.d/postfix reload
+```
+ * gmailからtest-hoge@mail.example.comにメールを送信してみる => 受信OK
+
 ## 参照サイト
  * [メールサーバー構築(Postfix+Dovecot) - CentOSで自宅サーバー構築](http://centossrv.com/postfix.shtml)
  * [Amazon EC2 (Amazon Linux) での Postfix インストールと設定｜道はなくても進むのだ。](http://blog.genies-ag.jp/2011/08/amazon-ec2-amazon-linux-postfix.html)
+ * [Postfix のエイリアスを正規表現で設定 - BitWalker](http://bitwalker.dtiblog.com/blog-entry-151.html)
