@@ -122,3 +122,7 @@ $ su - test
 1. メール受信確認
  * gmailからtest@mail.example.comにメールを送信してみる 
   * => 受信OK(/home/test/Maildir/newの中にメールに対応するファイルが作成されている)
+
+## 参照サイト
+ * [メールサーバー構築(Postfix+Dovecot) - CentOSで自宅サーバー構築](http://centossrv.com/postfix.shtml)
+ * [Amazon EC2 (Amazon Linux) での Postfix インストールと設定｜道はなくても進むのだ。](http://blog.genies-ag.jp/2011/08/amazon-ec2-amazon-linux-postfix.html)
