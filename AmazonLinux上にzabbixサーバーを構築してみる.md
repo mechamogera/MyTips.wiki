@@ -82,3 +82,6 @@ $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/schema.sql
 $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/images.sql 
 $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/data.sql
 ```
+ 1. ログイン
+  * アカウント名：admin
+  * パスワード：zabbix
