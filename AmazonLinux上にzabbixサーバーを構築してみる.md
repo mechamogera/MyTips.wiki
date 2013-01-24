@@ -77,6 +77,7 @@ $ sudo chkconfig httpd on
  1. WebUIから初期設定
   * http:[EC2のDNS名]/zabbixにアクセスし初期設定実行
  1. DB初期化
+  * DB作成後にやっても良い？
 ```
 $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/schema.sql
 $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/images.sql 
@@ -85,3 +86,7 @@ $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/data.sql
  1. ログイン
   * アカウント名：admin
   * パスワード：zabbix
+
+## 参照サイト
+ * [ZABBIXで脱・人手頼りの統合監視（2）：ZABBIXのインストール (1/4) - ＠IT](http://www.atmarkit.co.jp/ait/articles/0909/29/news103.html)
+ * [Receiving PHP error after install of Zabbix Frontend - ZABBIX Forums](https://www.zabbix.com/forum/showthread.php?t=28274)
