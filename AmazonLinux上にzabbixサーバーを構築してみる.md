@@ -1,3 +1,5 @@
+* 作成中（現状、zabbix-serverがmysqlにつなげていない、、、）
+
 ## 構築環境
  * Amazon Linux AMI 2012.09 64bit
  * zabbix20-2.0.4-1.el6.x86_64
