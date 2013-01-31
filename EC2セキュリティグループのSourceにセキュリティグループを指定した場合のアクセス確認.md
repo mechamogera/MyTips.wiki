@@ -56,3 +56,19 @@ $ echo "aaa" | sudo tee /var/www/html/index.html
   * PublicDNS：可
   * PrivateDNS：可
   * PrivateIP：可
+
+### SourceをPublicIPにした場合の確認
+ 1. sg1セキュリティグループを以下にする
+  * TCP Port:80 Source:sg2のPublicIP
+ 1. curlでEC2クライアントからPublicIPでアクセスしてみる：可
+
+### SourceをPrivateIPにした場合の確認
+ 1. sg1セキュリティグループを以下にする
+  * TCP Port:80 Source:sg2のPrivateIP
+ 1. curlでEC2クライアントからPublicIPでアクセスしてみる：不可(curl: (7) couldn't connect to hostに)
+
+### SourceをEIPにした場合の確認
+ 1. EC2クライアントにEIPを割り当てる
+ 1. sg1セキュリティグループを以下にする
+  * TCP Port:80 Source:sg2のEIP
+ 1. curlでEC2クライアントからPublicIPでアクセスしてみる：可
