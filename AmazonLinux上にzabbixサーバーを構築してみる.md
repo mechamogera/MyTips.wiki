@@ -85,6 +85,12 @@ $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/schema.sql
 $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/images.sql 
 $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/data.sql
 ```
+ 1. zabbixのDBPassword指定
+```
+$ cp /etc/zabbix-server.conf{,.org}
+$ vi /etc/zabbix-server.conf
+# => DBのPassword設定
+```
  1. ログイン
   * アカウント名：admin
   * パスワード：zabbix
