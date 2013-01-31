@@ -1,6 +1,6 @@
 ## 確認結果
  * NonVPC環境でEC2セキュリティグループのSourceにセキュリティグループを指定した場合、指定したEC2へのEIP/PublicIPでのアクセスは許可されない
- ** どうもAWSの仕様みたい[AWS Developer Forums: EC2 Security group rule not working ...](https://forums.aws.amazon.com/thread.jspa?threadID=113766)
+  * どうもAWSの仕様みたい[AWS Developer Forums: EC2 Security group rule not working ...](https://forums.aws.amazon.com/thread.jspa?threadID=113766)
 
 ## 確認内容
 ### 確認環境
@@ -58,18 +58,18 @@ $ echo "aaa" | sudo tee /var/www/html/index.html
   * PrivateDNS：可
   * PrivateIP：可
 
-### SourceをPublicIPにした場合の確認
+### SourceをPublicIPにした場合のPublicIPでのアクセス確認
  1. sg1セキュリティグループを以下にする
-  * TCP Port:80 Source:sg2のPublicIP
+  * TCP Port:80 Source:sg2のPublicIP/32
  1. curlでEC2クライアントからPublicIPでアクセスしてみる：可
 
-### SourceをPrivateIPにした場合の確認
+### SourceをPrivateIPにした場合のPublicIPでのアクセス確認
  1. sg1セキュリティグループを以下にする
-  * TCP Port:80 Source:sg2のPrivateIP
+  * TCP Port:80 Source:sg2のPrivateIP/32
  1. curlでEC2クライアントからPublicIPでアクセスしてみる：不可(curl: (7) couldn't connect to hostに)
 
-### SourceをEIPにした場合の確認
+### SourceをEIPにした場合のPublicIPでのアクセス確認
  1. EC2クライアントにEIPを割り当てる
  1. sg1セキュリティグループを以下にする
-  * TCP Port:80 Source:sg2のEIP
+  * TCP Port:80 Source:sg2のEIP/32
  1. curlでEC2クライアントからPublicIPでアクセスしてみる：可
