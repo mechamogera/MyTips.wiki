@@ -1,6 +1,6 @@
 ## 確認結果
  * 前提：EC2セキュリティグループのSourceにはセキュリティグループが指定でき、その場合Sourceに指定したセキュリティグループに所属するインスタンスからのアクセスが許可される。
- * NonVPC環境でEC2セキュリティグループのSourceにセキュリティグループを指定した場合、指定したEC2へのEIP/PublicIPでのアクセスは許可されない
+ * NonVPC環境でEC2セキュリティグループのSourceにセキュリティグループを指定した場合、指定したEC2へのEIP/PublicIPでのアクセスは許可されない(VPN環境の動作は未確認)
   * どうもAWSの仕様みたい([AWS Developer Forums: EC2 Security group rule not working ...](https://forums.aws.amazon.com/thread.jspa?threadID=113766))
   * PublicDNSはEC2内からアクセスすると実体はPrivateIP、EC2外からアクセスするとPublicIPとなるようである
 
