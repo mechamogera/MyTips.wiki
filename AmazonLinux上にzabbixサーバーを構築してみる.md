@@ -60,6 +60,7 @@ $ sudo diff -U 2 /etc/my.cnf{.org,}
 ```
  1. DB作成
 ```
+$ sudo /etc/init.d/mysqld start
 $ mysql -u root
 mysql> create database zabbix;
 mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'zabbixpassword';
@@ -68,7 +69,6 @@ mysql> exit
 ```
  1. 各サービス起動
 ```
-$ sudo /etc/init.d/mysqld start
 $ sudo chkconfig mysqld on
 
 $ sudo /etc/init.d/zabbix-server start
