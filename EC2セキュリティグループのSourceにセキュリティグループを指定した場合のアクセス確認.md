@@ -1,5 +1,6 @@
 ## 確認結果
  * NonVPC環境でEC2セキュリティグループのSourceにセキュリティグループを指定した場合、指定したEC2へのEIP/PublicIPでのアクセスは許可されない
+ ** どうもAWSの仕様みたい[AWS Developer Forums: EC2 Security group rule not working ...](https://forums.aws.amazon.com/thread.jspa?threadID=113766)
 
 ## 確認内容
 ### 確認環境
