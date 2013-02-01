@@ -1,12 +1,10 @@
-* 作成中（現状、zabbix-serverがmysqlにつなげていない、、、）
-
 ## 構築環境
  * Amazon Linux AMI 2012.09 64bit
  * zabbix20-2.0.4-1.el6.x86_64
  * mysql55-5.5.29-1.27.amzn1.x86_64
  * httpd-2.2.23-1.25.amzn1.x86_64
 
-## 構築手順
+## サーバー構築手順
  1. タイムゾーンをJSTに
 ```
 $ sudo cp /usr/share/zoneinfo/Japan /etc/localtime
@@ -67,6 +65,20 @@ mysql> grant all privileges on zabbix.* to zabbix@localhost identified by 'zabbi
 mysql> flush privileges;
 mysql> exit
 ```
+ 1. DB初期化
+  * DB作成後にやっても良い？
+```
+$ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/schema.sql
+$ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/images.sql 
+$ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/data.sql
+```
+ 1. zabbixのDBPassword指定
+```
+$ sudo cp /etc/zabbix-server.conf{,.org}
+$ sudo chmod 666 /etc/zabbix-server.conf
+$ sudo vi /etc/zabbix-server.conf
+# => DBのPassword設定
+```
  1. 各サービス起動
 ```
 $ sudo chkconfig mysqld on
@@ -78,22 +90,11 @@ $ sudo chkconfig httpd on
 ```
  1. WebUIから初期設定
   * http:[EC2のDNS名]/zabbixにアクセスし初期設定実行
- 1. DB初期化
-  * DB作成後にやっても良い？
-```
-$ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/schema.sql
-$ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/images.sql 
-$ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/data.sql
-```
- 1. zabbixのDBPassword指定
-```
-$ cp /etc/zabbix-server.conf{,.org}
-$ vi /etc/zabbix-server.conf
-# => DBのPassword設定
-```
  1. ログイン
   * アカウント名：admin
   * パスワード：zabbix
+ 1. 日本語設定
+  * タブ「管理」 => タブ「ユーザー」 => 「Admin」クリック => 言語を日本語に設定
 
 ## 参照サイト
  * [ZABBIXで脱・人手頼りの統合監視（2）：ZABBIXのインストール (1/4) - ＠IT](http://www.atmarkit.co.jp/ait/articles/0909/29/news103.html)
