@@ -109,10 +109,10 @@ $ sudo diff -U 0 /etc/zabbix_agentd.conf{.org,}
 +++ /etc/zabbix_agentd.conf 2013-02-01 02:26:38.698843635 +0000
 @@ -82 +82 @@
 -Server=127.0.0.1
-+Server=ec2-54-248-168-7.ap-northeast-1.compute.amazonaws.com
++Server=[ZabbixサーバーのPublcDNS]
 @@ -123 +123 @@
 -ServerActive=127.0.0.1
-+ServerActive=ec2-54-248-168-7.ap-northeast-1.compute.amazonaws.com
++ServerActive=[ZabbixサーバーのPublcDNS]
 @@ -134 +134 @@
 -Hostname=Zabbix server
 +Hostname=zabbix-agent2
