@@ -66,7 +66,6 @@ mysql> flush privileges;
 mysql> exit
 ```
  1. DB初期化
-  * DB作成後にやっても良い？
 ```
 $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/schema.sql
 $ mysql -uzabbix -pzabbixpassword zabbix < /usr/share/zabbix-mysql/images.sql 
