@@ -4,7 +4,8 @@
  * mysql55-5.5.29-1.27.amzn1.x86_64
  * httpd-2.2.23-1.25.amzn1.x86_64
 
-## サーバー構築手順
+## zabbixサーバー構築手順
+ 1. zabbixサーバー用のEC2インスタンス作成(ポート10051番オープン)
  1. タイムゾーンをJSTに
 ```
 $ sudo cp /usr/share/zoneinfo/Japan /etc/localtime
@@ -94,6 +95,44 @@ $ sudo chkconfig httpd on
   * パスワード：zabbix
  1. 日本語設定
   * タブ「管理」 => タブ「ユーザー」 => 「Admin」クリック => 言語を日本語に設定
+
+## agentサーバー環境構築
+ 1. anget用のEC2インスタンス構築(ポート番号10050番オープン)
+ 1. agent設定
+```
+$ sudo yum update -y
+$ sudo yum install --enablerepo=epel zabbix20-agent
+$ sudo cp /etc/zabbix_agentd.conf{,.org}
+$ sudo vi /etc/zabbix_agent.conf
+$ sudo diff -U 0 /etc/zabbix_agentd.conf{.org,}
+--- /etc/zabbix_agentd.conf.org 2013-02-01 02:11:18.542491121 +0000
++++ /etc/zabbix_agentd.conf 2013-02-01 02:26:38.698843635 +0000
+@@ -82 +82 @@
+-Server=127.0.0.1
++Server=ec2-54-248-168-7.ap-northeast-1.compute.amazonaws.com
+@@ -123 +123 @@
+-ServerActive=127.0.0.1
++ServerActive=ec2-54-248-168-7.ap-northeast-1.compute.amazonaws.com
+@@ -134 +134 @@
+-Hostname=Zabbix server
++Hostname=zabbix-agent2
+$ sudo /etc/init.d/zabbix-agent start
+```
+
+## サーバーとagent接続(対象を監視してみる)
+ 1. WebUIからログイン
+ 1. タブ「設定」→ タブ「ホスト」→ タブ「ホストの作成」
+ 1. ホスト名：zabbix-agent2
+  * ホスト名(agentのHostnameの設定と一致する必要がある)：zabbix-agent2
+  * 表示名：zabbix-agent2
+  * エージェントのインターフェースのDNS名：[agentのEC2のPublicDNS]
+  * エージェントのインターフェースの接続方式：DNS
+ 1. ホスト一覧から対象エージェントの「アイテム」クリック → 「アイテムの作成」
+  * 名前：MemoryTotalSize
+  * キー：vm.memory.size[total]
+ 1. タブ「監視データ」→ タブ「最新データ」
+ 1. ホスト横の「+」クリックしてMemoryTotalSizeの「グラフ」クリック
+  * => グラフでメモリ量が表示されている
 
 ## 参照サイト
  * [ZABBIXで脱・人手頼りの統合監視（2）：ZABBIXのインストール (1/4) - ＠IT](http://www.atmarkit.co.jp/ait/articles/0909/29/news103.html)
