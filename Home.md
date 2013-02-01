@@ -80,6 +80,9 @@
  * [C++言語で簡単なRuby拡張ライブラリを書いてみた — Gist](https://gist.github.com/3838813)
  * [[拡張ライブラリをgem化してみる]]
 
+### zabbix
+ * [Zabbix APIをRubyから利用する場合どのライブラリが良いのか調べてみる](https://gist.github.com/4689505)
+
 ### capystrano 
  * [[capystranoを試してみる]]
 
