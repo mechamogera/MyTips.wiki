@@ -25,13 +25,13 @@ $ sudo visudo
 # => RBENV_ROOTをenv_keepに追加
 Defaults    env_keep += "RBENV_ROOT"
 # => secure_pathに/usr/local/rbenv/bin追加
-Defaults    secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/usr/local/rbenv/bin
+Defaults    secure_path = /usr/local/rbenv/bin:/sbin:/bin:/usr/sbin:/usr/bin
 ```
  1. ruby-buildインストール
 ```
 $ sudo mkdir /usr/local/rbenv/plugins
 $ cd /usr/local/rbenv/plugins
-$ git clone git://github.com/sstephenson/ruby-build.git
+$ sudo git clone git://github.com/sstephenson/ruby-build.git
 ```
  1. rubyインストール
 ```
