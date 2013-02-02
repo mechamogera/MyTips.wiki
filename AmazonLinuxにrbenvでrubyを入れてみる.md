@@ -16,3 +16,7 @@ $ echo 'export RBENV_ROOT=/usr/local/rbenv' >> ~/.bash_profile
 $ echo 'export PATH=$RBENV_ROOT/bin:$PATH' >> ~/.bash_profile
 $ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 ```
+ 1. ruby-buildインストール
+```
+ $ sudo mkdir /usr/local/rbenv/plugins
+```
