@@ -1,5 +1,8 @@
+ * 作成中
+
 ## 試した環境
  * Amazon Linux AMI 2012.09
+ * rbenv 0.4.0-13-ge3f72eb
 
 ## 手順
  1. 前準備
@@ -38,3 +41,9 @@ $ sudo rbenv install 1.9.3-p374
 $ sudo rbenv global 1.9.3-p374
 $ ruby -v
 ```
+
+## リンク
+ * [全ユーザーで共通のrbenv+ruby-buildを使用する環境を構築する - 一分一秒真剣勝負！](http://yatmsu.hatenablog.com/entry/20120413/1334300058)
+ * [AmazonLinuxに共通rbenvを入れたメモ - タケユー・ブログ](http://blog.takeyu-web.com/entry/2012/09/08/101604)
+ * [sstephenson/rbenv · GitHub](https://github.com/sstephenson/rbenv/#how-it-works)
+ * [sstephenson/ruby-build · GitHub](https://github.com/sstephenson/ruby-build)
