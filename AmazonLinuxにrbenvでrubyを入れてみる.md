@@ -38,6 +38,7 @@ $ sudo git clone git://github.com/sstephenson/ruby-build.git
 $ rbenv install -l
 # => インストール可能なバージョン確認
 $ sudo rbenv install 1.9.3-p374
+$ sudo rbenv rehash
 $ sudo rbenv global 1.9.3-p374
 $ ruby -v
 ```
