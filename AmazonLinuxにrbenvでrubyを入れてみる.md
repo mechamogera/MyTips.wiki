@@ -41,6 +41,41 @@ $ sudo rbenv install 1.9.3-p374
 $ sudo rbenv rehash
 $ sudo rbenv global 1.9.3-p374
 $ ruby -v
+$ which gem
+```
+ 1. gemなどインストール
+```
+$ sudo gem install bundler --no-rdoc --no-ri
+$ bundle init
+$ bundle instal --path vendor/bundle
+```
+
+## うまくいかなかった
+### システムのbundleコマンドが使われる
+ * システムのbundleコマンドがつかわれてしまう現象が発生した(原因不明)
+  * rbenv rehashしてもなおらない
+```
+$ bundle list
+$ rbenv exec bundle list
+# => 結果が違う
+
+$ bundle list
+$ /usr/bin/bundle list
+# => 結果が同じ
+
+$ rbenv exec bundle list
+$ /usr/local/rbenv/shims/bundle list
+# => 結果が同じ
+
+$ which bundle
+# => /usr/local/rbenv/shims/bundle
+# => whichによるパス確認は正しいように見える
+```
+ * ログインしなおしたらrbenvのbundleが使われるようになった
+```
+$ bundle list
+$ /usr/local/rbenv/shims/bundle list
+# => 結果が同じ
 ```
 
 ## リンク
