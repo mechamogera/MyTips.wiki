@@ -1,5 +1,3 @@
- * 作成中
-
 ## 試した環境
  * Amazon Linux AMI 2012.09
  * rbenv 0.4.0-13-ge3f72eb
