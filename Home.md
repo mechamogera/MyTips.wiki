@@ -47,6 +47,7 @@
 
 ### Amazon Linux関係
  * [[Amazon Linuxにrvmを導入する]]
+ * [[AmazonLinuxにrbenvでrubyを入れてみる]]
  * [[EC2インスタンスでhttp proxyサーバーを利用する]]
  * [[Amazon Linuxのsquidで帯域制御したフォワードプロキシをたててみる]]
  * [[Amazon LinuxにIRCサーバーを立ててみる]]
