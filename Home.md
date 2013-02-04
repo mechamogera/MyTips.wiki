@@ -23,28 +23,6 @@
  * [[squidでの認証付きプロキシサーバーへの多段プロキシ構築]]
 
 ## aws
-### IAM
- * [[EC2上で設定されたIAM RoleのAccessKeyIdとSecretAccessKeyを取得する]]
- * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
- * [[IAM roleを設定しEC2でS3特定バケットにアクセスできるようにする]]
- * [[IAMRoleのトークンによるS3アクセス時のトークンの期限切れについて]]
-
-### ec2
- * [[EC2セキュリティグループのSourceにセキュリティグループを指定した場合のアクセス確認]]
-
-### s3
- * [[EC2とS3をさわってみる]]
- * [[s3cmdとs3syncをさわってみる]]
- * [[s3でアクセスログを取得する]]
- * [[s3へのput objectで400のRequestTimeoutが発生する現象について]]
- * [[S3でプロキシサーバーからのアクセスのみを許可してみる]]
- * [[S3の転送速度を計測してみた]]
-
-### ELB
- * [[ELBとAutoScalingをさわってみる]]
- * [[ELBメモ]]
- * [[ELBのEC2のOut of Serviceへの移行について調査]]
-
 ### Amazon Linux関係
  * [[Amazon Linuxにrvmを導入する]]
  * [[AmazonLinuxにrbenvでrubyを入れてみる]]
@@ -52,11 +30,48 @@
  * [[Amazon Linuxのsquidで帯域制御したフォワードプロキシをたててみる]]
  * [[Amazon LinuxにIRCサーバーを立ててみる]]
   * [[sshポートフォワーディング専用ユーザを作成してみる]]
+ * [[AmazonLinuxでGlusterFSを試してみる]]
+ * [[AWS上のpostfixでメールを受信してみる]]
+ * [[AmazonLinux上にzabbixサーバーを構築してみる]]
+
+### CloudWatch
+ * [[CloudWatchをさわってみる]]
+
+### CloudFront
+ * [[CloudFrontについてのメモ]]
 
 ### EBS
  * [[EBSをEC2にマウントしてみる]]
  * [[マウントしたEBSにmysqlのデータを置いてみる]]
  * [EBSボリュームのスナップショットを作成するrubyスクリプト — Gist](https://gist.github.com/4248981)
+
+### EC2
+ * [[EC2セキュリティグループのSourceにセキュリティグループを指定した場合のアクセス確認]]
+
+### ELB
+ * [[ELBとAutoScalingをさわってみる]]
+ * [[ELBメモ]]
+ * [[ELBのEC2のOut of Serviceへの移行について調査]]
+
+### IAM
+ * [[EC2上で設定されたIAM RoleのAccessKeyIdとSecretAccessKeyを取得する]]
+ * [[S3特定バケットにアップロードできるだけの権限のユーザを作成する]]
+ * [[IAM roleを設定しEC2でS3特定バケットにアクセスできるようにする]]
+ * [[IAMRoleのトークンによるS3アクセス時のトークンの期限切れについて]]
+
+### RDS
+ * [[RDSのcharacter setをutf8に]]
+
+### Route53
+ * [Route53のDynamicDNS設定Rubyスクリプト — Gist](https://gist.github.com/3973319)
+
+### S3
+ * [[EC2とS3をさわってみる]]
+ * [[s3cmdとs3syncをさわってみる]]
+ * [[s3でアクセスログを取得する]]
+ * [[s3へのput objectで400のRequestTimeoutが発生する現象について]]
+ * [[S3でプロキシサーバーからのアクセスのみを許可してみる]]
+ * [[S3の転送速度を計測してみた]]
 
 ### VPC
  * [[VPCをさわってみる]]
@@ -65,16 +80,8 @@
 
 ### その他
  * [[EC2とS3をさわってみる]]
- * [[CloudWatchをさわってみる]]
- * [[CloudFrontについてのメモ]]
- * [[RDSのcharacter setをutf8に]]
  * [[AWSコマンドラインツールのプロキシ使用]]
  * [[VPCとvyattaでiPhoneからWebProxyを使ってみる]]
- * [Route53のDynamicDNS設定Rubyスクリプト — Gist](https://gist.github.com/3973319)
- * [[AmazonLinuxでGlusterFSを試してみる]]
- * [[AWS上のpostfixでメールを受信してみる]]
- * [[AmazonLinux上にzabbixサーバーを構築してみる]]
-
 
 ## ruby
  * [[Rubyでhttp通信内容を確認する]]
