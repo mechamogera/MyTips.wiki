@@ -22,6 +22,9 @@
  * [[squidでcacheを使わないようにしてみる]]
  * [[squidでの認証付きプロキシサーバーへの多段プロキシ構築]]
 
+### zabbix
+ * [[zabbixでホストの自動登録をしてみる]]
+
 ## aws
 ### Amazon Linux関係
  * [[Amazon Linuxにrvmを導入する]]
