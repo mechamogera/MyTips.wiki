@@ -25,6 +25,7 @@
 ### zabbix
  * [[zabbixでホストの自動登録をしてみる]]
  * [zabbixでホスト登録するrubyスクリプト](https://gist.github.com/mechamogera/4689912)
+ * [[zabbix_senderで任意のデータをサーバーで表示させてみる]]
 
 ## aws
 ### Amazon Linux関係
