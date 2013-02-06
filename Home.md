@@ -41,6 +41,8 @@
 
 ### CloudWatch
  * [[CloudWatchをさわってみる]]
+ * [CloudWatchから料金情報を取得するRubyスクリプト](https://gist.github.com/mechamogera/4115079)
+ * [CloudWachからの情報取得スクリプト](https://gist.github.com/mechamogera/4720627)
 
 ### CloudFront
  * [[CloudFrontについてのメモ]]
