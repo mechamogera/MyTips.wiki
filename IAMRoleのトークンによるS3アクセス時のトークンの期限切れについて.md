@@ -1,6 +1,5 @@
-* この問題は最新のgemでは解決されているっぽいです
+* この問題は最新のgemでは解決されているっぽいです(動作は未確認)。
  * AmazonLinuxのyumではいるaws-sdkの1.8.0ではまだ発生
- * aws-sdk 1.8.1.2で下記スクリプトを実行して朝9:30から翌日の8:30までExpiredToken発生なし
  * [fix expired_credentials? expired token error code name for SQS by xli · Pull Request #108 · aws/aws-sdk-ruby](https://github.com/aws/aws-sdk-ruby/pull/108)で対応されたっぽい
   * => エラーコードにExpiredTokenが返ってきたらrefreshされるようになった(今まではExpiredTokenExceptionの場合のみ)
   * => 実験したところS3からはExpiredTokenが返ってきてた
