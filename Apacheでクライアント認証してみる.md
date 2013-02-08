@@ -18,15 +18,17 @@ $ sudo yum install http mod_ssl openssl openssl-devel -y
 ```
 $ echo "aaa" | sudo tee /var/www/html/index.html
 $ sudo vi /etc/httpd/conf.d/test.conf
-$ sudo cat /etc/httpd/conf.d/test.conf
-<VirtualHost *:80>
-  DocumentRoot /var/www/html
-</VirtualHost>
-$ sudo /etc/init.d/httpd start
 
 $ sudo cp /etc/httpd/conf.d/ssl.conf{,.org}
 $ sudo vi /etc/httpd/conf.d/ssl.conf
 # => VirtualHost部分を削除
+
+$ sudo cat /etc/httpd/conf.d/test.conf
+<VirtualHost *:80>
+  DocumentRoot /var/www/html
+</VirtualHost>
+
+$ sudo /etc/init.d/httpd start
 ```
  1. http://[ec2のPublicDNS名]アクセス
   * => aaaページ表示
