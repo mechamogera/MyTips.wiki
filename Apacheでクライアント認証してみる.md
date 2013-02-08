@@ -7,6 +7,8 @@
  * openssl-1.0.0j-1.43.amzn1.x86_64
 
 ## 手順
+
+### 前準備
  1. ec2起動
 ```
 $ sudo yum update -y
@@ -28,6 +30,8 @@ $ sudo vi /etc/httpd/conf.d/ssl.conf
 ```
  1. http://[ec2のPublicDNS名]アクセス
   * => aaaページ表示
+
+### SSL設定
  1. ssl設定
 ```
 $ mkdir tmp
@@ -56,6 +60,8 @@ $ sudo /etc/init.d/httpd restart
 ```
  1. https://[ec2のPublicDNS名]アクセス
   * => 証明書を認証するとaaa表示
+
+### クライアント認証設定
  1. 自己CA証明書作成
 ```
 $ sudo mkdir -p /etc/pki/example/newcerts
