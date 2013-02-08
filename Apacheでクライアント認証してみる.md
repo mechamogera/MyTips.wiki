@@ -13,6 +13,7 @@ $ sudo yum update -y
 $ sudo yum install http mod_ssl openssl openssl-devel -y
 ```
  1. httpd設定
+```
 $ echo "aaa" | sudo tee /var/www/html/index.html
 $ sudo vi /etc/httpd/conf.d/test.conf
 $ sudo cat /etc/httpd/conf.d/test.conf
