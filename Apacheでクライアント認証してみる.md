@@ -1,12 +1,12 @@
 作成中
 
-h2. 環境
+## 環境
  * Amazon Linux AMI 2012.09 64bit
  * httpd-2.2.23-1.25.amzn1.x86_64
  * mod_ssl-2.2.23-1.25.amzn1.x86_6
  * openssl-1.0.0j-1.43.amzn1.x86_64
 
-h2. 手順
+## 手順
  1. ec2起動
 ```
 $ sudo yum update -y
@@ -51,4 +51,4 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 $ sudo /etc/init.d/httpd restart
 ```
  1. https://[ec2のPublicDNS名]アクセス
-  * 証明書を認証するとaaa表示
+  * => 証明書を認証するとaaa表示
