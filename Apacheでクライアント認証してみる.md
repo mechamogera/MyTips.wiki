@@ -61,7 +61,7 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 $ sudo /etc/init.d/httpd restart
 ```
  1. https://[ec2のPublicDNS名]アクセス
-  * => 証明書を認証するとaaa表示
+  * => server.crtをブラウザに取り込んでおいて認証しておくとaaa表示
 
 ### クライアント認証設定
  1. 自己CA証明書作成
