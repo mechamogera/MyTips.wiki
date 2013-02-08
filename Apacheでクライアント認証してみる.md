@@ -21,6 +21,10 @@ $ sudo cat /etc/httpd/conf.d/test.conf
   DocumentRoot /var/www/html
 </VirtualHost>
 $ sudo /etc/init.d/httpd start
+
+$ sudo cp /etc/httpd/conf.d/ssl.conf{,.org}
+$ sudo vi /etc/httpd/conf.d/ssl.conf
+# => VirtualHost部分を削除
 ```
  1. http://[ec2のPublicDNS名]アクセス
   * => aaaページ表示
@@ -52,3 +56,66 @@ $ sudo /etc/init.d/httpd restart
 ```
  1. https://[ec2のPublicDNS名]アクセス
   * => 証明書を認証するとaaa表示
+ 1. 自己CA証明書作成
+```
+$ sudo mkdir -p /etc/pki/example/newcerts
+$ cd /etc/pki/example/
+$ echo "01" | sudo tee serial
+$ sudo touch index.txt
+$ sudo cp /etc/pki/tls/openssl.cnf openssl_ca.cnf
+$ sudo vi openssl_ca.cnf
+# => dir = /etc/pki/example に
+$ sudo openssl req -new -x509 -keyout cakey.pem -out cacert.pem -days 3560 -config openssl_ca.cnf
+# => password: passwordに
+
+# => 以下のような感じで入力
+Country Name (2 letter code) [XX]:JP
+State or Province Name (full name) []:Tokyo
+Locality Name (eg, city) [Default City]:
+Organization Name (eg, company) [Default Company Ltd]:
+Organizational Unit Name (eg, section) []:
+Common Name (eg, your name or your server's hostname) []:www.example.com
+Email Address []:
+```
+ 1. クライアント証明用のファイル準備
+```
+$ sudo mkdir Client
+$ cd Client/
+$ sudo openssl genrsa -out client.key 1024
+$ sudo openssl req -new -key client.key -out client.csr -sha1
+
+Country Name (2 letter code) [XX]:JP
+State or Province Name (full name) []:Tokyo
+Locality Name (eg, city) [Default City]:
+Organization Name (eg, company) [Default Company Ltd]:
+Organizational Unit Name (eg, section) []:
+Common Name (eg, your name or your server's hostname) []:www.example.com
+Email Address []:
+
+$ sudo cp ../openssl_ca.cnf .
+$ sudo vi openssl_ca.cnf
+# => dir = /etc/pki/example
+# => private_key     = $dir/cakey.pem に
+# => nsCertType = client, email に
+$ sudo openssl ca -config openssl_ca.cnf -out client.crt -infiles client.csr
+$ sudo openssl pkcs12 -export -in client.crt -inkey client.key -certfile ../cacert.pem -name www.example.com -caname www.example.com -out pom.p12
+```
+ 1. httpd設定クライアント認証対応
+```
+$ sudo vi /etc/httpd/conf.d/test.conf
+$ sudo cat /etc/httpd/conf.d/test.conf
+<VirtualHost *:443>
+  DocumentRoot /var/www/html
+
+  SSLEngine on
+  SSLProtocol all -SSLv2
+  SSLCipherSuite ALL:!ADH:!EXPORT:!SSLv2:RC4+RSA:+HIGH:+MEDIUM:+LOW
+  SSLCertificateFile /etc/pki/tls/certs/server.crt
+  SSLCertificateKeyFile /etc/pki/tls/private/server.key
+
+  SSLCACertificatePath /etc/pki/example
+  SSLCACertificateFile /etc/pki/example/cacert.pem
+  SSLVerifyClient require
+</VirtualHost>
+$ sudo /etc/init.d/httpd restart
+```
