@@ -119,3 +119,10 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 </VirtualHost>
 $ sudo /etc/init.d/httpd restart
 ```
+ 1. pom.p12をブラウザに取り込んでhttps://[ec2のPublicDNS名]アクセス
+  * => うまくいかず
+
+## 参照サイト
+ * [Redmine(Apache+passenger) での SSL(自己署名) の設定 - hogehoge foobar Blog Style5](http://d.hatena.ne.jp/mrgoofy33/20110209/1297262978)
+ * [黒ぶちメガネのblog » Blog Archiv » Apacheのクライアント認証をしてみた。](http://www.kurobuti.com/blog/?p=3205)
+ * [Apache-sslでクライアント認証](http://park12.wakwak.com/~vfr/debian/web/apache-ssl/index.html)
