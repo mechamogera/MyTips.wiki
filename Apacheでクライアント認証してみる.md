@@ -127,8 +127,40 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 </VirtualHost>
 $ sudo /etc/init.d/httpd restart
 ```
- 1. pom.p12をブラウザに取り込んでhttps://[ec2のPublicDNS名]アクセス
-  * => うまくいかず
+ 1. https://[ec2のPublicDNS名]アクセス
+  * => pom.p12をブラウザに取り込んでおくとaaa表示
+
+### クライアント証明用のファイル準備(簡易バージョン)
+ 1. サーバー設定
+```
+$ mkdir tmp
+$ cd tmp
+$ openssl genrsa -out client.key 1024
+$ openssl req -new -key client.key -out server.pem -sha1
+$ openssl x509 -in client.pem -out client.crt -req -signkey client.key -days 365 -sha1
+$ chmod 400 client.crt
+$ sudo mkdir /cert
+$ sudo cp client.crt /cert
+$ openssl pkcs12 -export -inkey server.key -in server.crt -out server.p12
+
+$ sudo vi /etc/httpd/conf.d/test.conf
+$ sudo cat /etc/httpd/conf.d/test.conf
+<VirtualHost *:443>
+  DocumentRoot /var/www/html
+
+  SSLEngine on
+  SSLProtocol all -SSLv2
+  SSLCipherSuite ALL:!ADH:!EXPORT:!SSLv2:RC4+RSA:+HIGH:+MEDIUM:+LOW
+  SSLCertificateFile /etc/pki/tls/certs/server.crt
+  SSLCertificateKeyFile /etc/pki/tls/private/server.key
+
+  SSLCACertificateFile /cert/client.crt
+  SSLVerifyClient require
+</VirtualHost>
+$ sudo /etc/init.d/httpd restart
+```
+ 1. https://[ec2のPublicDNS名]アクセス
+  * => server.p12をブラウザに取り込んでおくとaaa表示
 
 ## 参照サイト
  * [Redmine(Apache+passenger) での SSL(自己署名) の設定 - hogehoge foobar Blog Style5](http://d.hatena.ne.jp/mrgoofy33/20110209/1297262978)
