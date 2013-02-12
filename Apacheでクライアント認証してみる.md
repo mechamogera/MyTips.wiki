@@ -136,7 +136,7 @@ $ sudo /etc/init.d/httpd restart
 $ mkdir tmp
 $ cd tmp
 $ openssl genrsa -out client.key 1024
-$ openssl req -new -key client.key -out server.pem -sha1
+$ openssl req -new -key client.key -out client.pem -sha1
 $ openssl x509 -in client.pem -out client.crt -req -signkey client.key -days 365 -sha1
 $ chmod 400 client.crt
 $ sudo mkdir /cert
