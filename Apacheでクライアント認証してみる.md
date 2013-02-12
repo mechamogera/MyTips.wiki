@@ -1,5 +1,3 @@
-作成中
-
 ## 環境
  * Amazon Linux AMI 2012.09 64bit
  * httpd-2.2.23-1.25.amzn1.x86_64
