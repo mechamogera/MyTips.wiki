@@ -136,12 +136,12 @@ $ sudo /etc/init.d/httpd restart
 $ mkdir tmp
 $ cd tmp
 $ openssl genrsa -out client.key 1024
-$ openssl req -new -key client.key -out client.pem -sha1
+$ openssl req -new -key client.key -out server.pem -sha1
 $ openssl x509 -in client.pem -out client.crt -req -signkey client.key -days 365 -sha1
 $ chmod 400 client.crt
 $ sudo mkdir /cert
 $ sudo cp client.crt /cert
-$ openssl pkcs12 -export -inkey client.key -in client.crt -out client.p12
+$ openssl pkcs12 -export -inkey server.key -in server.crt -out server.p12
 
 $ sudo vi /etc/httpd/conf.d/test.conf
 $ sudo cat /etc/httpd/conf.d/test.conf
@@ -160,7 +160,7 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 $ sudo /etc/init.d/httpd restart
 ```
  1. https://[ec2のPublicDNS名]アクセス
-  * => client.p12をブラウザに取り込んでおくとaaa表示
+  * => server.p12をブラウザに取り込んでおくとaaa表示
 
 ## 参照サイト
  * [Redmine(Apache+passenger) での SSL(自己署名) の設定 - hogehoge foobar Blog Style5](http://d.hatena.ne.jp/mrgoofy33/20110209/1297262978)
