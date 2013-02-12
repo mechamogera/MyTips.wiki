@@ -15,12 +15,12 @@ $ sudo yum install http mod_ssl openssl openssl-devel -y
  1. httpd設定
 ```
 $ echo "aaa" | sudo tee /var/www/html/index.html
-$ sudo vi /etc/httpd/conf.d/test.conf
 
 $ sudo cp /etc/httpd/conf.d/ssl.conf{,.org}
 $ sudo vi /etc/httpd/conf.d/ssl.conf
 # => VirtualHost部分を削除
 
+$ sudo vi /etc/httpd/conf.d/test.conf
 $ sudo cat /etc/httpd/conf.d/test.conf
 <VirtualHost *:80>
   DocumentRoot /var/www/html
