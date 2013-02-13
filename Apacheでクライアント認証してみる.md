@@ -99,10 +99,8 @@ Common Name (eg, your name or your server's hostname) []:www.example.com
 Email Address []:
 
 $ sudo cp ../openssl_ca.cnf .
-$ sudo vi openssl_ca.cnf
-# => dir = /etc/pki/example
-# => private_key     = $dir/cakey.pem に
-# => nsCertType = client, email に
+$ sudo sed -i -e "s|^private_key\t*=.*$|private_key\t= \$dir/cakey.pem\t\t# The private key|g" openssl_ca.cnf
+$ sudo sed -i -e "s|^# nsCertType = client, email$|nsCertType = client, email|g" openssl_ca.cnf
 $ sudo openssl ca -config openssl_ca.cnf -out client.crt -infiles client.csr
 $ sudo openssl pkcs12 -export -in client.crt -inkey client.key -certfile ../cacert.pem -name www.example.com -caname www.example.com -out pom.p12
 ```
