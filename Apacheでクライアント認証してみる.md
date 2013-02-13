@@ -117,7 +117,6 @@ $ sudo cat /etc/httpd/conf.d/test.conf
   SSLCertificateFile /etc/pki/tls/certs/server.crt
   SSLCertificateKeyFile /etc/pki/tls/private/server.key
 
-  SSLCACertificatePath /etc/pki/example
   SSLCACertificateFile /etc/pki/example/cacert.pem
   SSLVerifyClient require
 </VirtualHost>
