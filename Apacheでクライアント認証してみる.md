@@ -59,6 +59,7 @@ $ sudo /etc/init.d/httpd restart
 ```
  1. https://[ec2のPublicDNS名]アクセス
   * => server.crtをブラウザに取り込んでおいて認証しておくとaaa表示
+  * ※ firefoxなら設定 => 「詳細」 => 「暗号化」 => 「証明書を表示」 => 「サーバ証明書」でserver.crtを読み込み「信頼性を設定」で信頼するよう設定しておく
 
 ### クライアント認証設定
  1. 自己CA証明書作成
@@ -68,8 +69,7 @@ $ cd /etc/pki/example/
 $ echo "01" | sudo tee serial
 $ sudo touch index.txt
 $ sudo cp /etc/pki/tls/openssl.cnf openssl_ca.cnf
-$ sudo vi openssl_ca.cnf
-# => dir = /etc/pki/example に
+$ sudo sed -i -e "s|^dir.*# Where everything is kept|dir\t\t= /etc/pki/example\t# Where everything is kept|g" openssl_ca.cnf
 $ sudo openssl req -new -x509 -keyout cakey.pem -out cacert.pem -days 3560 -config openssl_ca.cnf
 # => password: passwordに
 
@@ -98,10 +98,8 @@ Common Name (eg, your name or your server's hostname) []:www.example.com
 Email Address []:
 
 $ sudo cp ../openssl_ca.cnf .
-$ sudo vi openssl_ca.cnf
-# => dir = /etc/pki/example
-# => private_key     = $dir/cakey.pem に
-# => nsCertType = client, email に
+$ sudo sed -i -e "s|^private_key\t*=.*$|private_key\t= \$dir/cakey.pem\t\t# The private key|g" openssl_ca.cnf
+$ sudo sed -i -e "s|^# nsCertType = client, email$|nsCertType = client, email|g" openssl_ca.cnf
 $ sudo openssl ca -config openssl_ca.cnf -out client.crt -infiles client.csr
 $ sudo openssl pkcs12 -export -in client.crt -inkey client.key -certfile ../cacert.pem -name www.example.com -caname www.example.com -out pom.p12
 ```
@@ -118,7 +116,6 @@ $ sudo cat /etc/httpd/conf.d/test.conf
   SSLCertificateFile /etc/pki/tls/certs/server.crt
   SSLCertificateKeyFile /etc/pki/tls/private/server.key
 
-  SSLCACertificatePath /etc/pki/example
   SSLCACertificateFile /etc/pki/example/cacert.pem
   SSLVerifyClient require
 </VirtualHost>
@@ -138,7 +135,7 @@ $ openssl x509 -in client.pem -out client.crt -req -signkey client.key -days 365
 $ chmod 400 client.crt
 $ sudo mkdir /cert
 $ sudo cp client.crt /cert
-$ openssl pkcs12 -export -inkey server.key -in server.crt -out server.p12
+$ openssl pkcs12 -export -inkey client.key -in client.crt -out client.p12
 
 $ sudo vi /etc/httpd/conf.d/test.conf
 $ sudo cat /etc/httpd/conf.d/test.conf
