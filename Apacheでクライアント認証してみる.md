@@ -70,8 +70,7 @@ $ cd /etc/pki/example/
 $ echo "01" | sudo tee serial
 $ sudo touch index.txt
 $ sudo cp /etc/pki/tls/openssl.cnf openssl_ca.cnf
-$ sudo vi openssl_ca.cnf
-# => dir = /etc/pki/example に
+$ sudo sed -i -e "s|^dir.*# Where everything is kept|dir\t\t= /etc/pki/example\t# Where everything is kept|g" openssl_ca.cnf
 $ sudo openssl req -new -x509 -keyout cakey.pem -out cacert.pem -days 3560 -config openssl_ca.cnf
 # => password: passwordに
 
