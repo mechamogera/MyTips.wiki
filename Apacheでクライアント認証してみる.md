@@ -123,6 +123,7 @@ $ sudo /etc/init.d/httpd restart
 ```
  1. https://[ec2のPublicDNS名]アクセス
   * => pom.p12をブラウザに取り込んでおくとaaa表示
+  * ※ firefoxなら設定 => 「詳細」 => 「暗号化」 => 「証明書を表示」 => 「あなたの証明書」でpom.p12を読み込む
 
 ### クライアント証明用のファイル準備(簡易バージョン)
  1. サーバー設定
@@ -154,7 +155,7 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 $ sudo /etc/init.d/httpd restart
 ```
  1. https://[ec2のPublicDNS名]アクセス
-  * => server.p12をブラウザに取り込んでおくとaaa表示
+  * => client.p12をブラウザに取り込んでおくとaaa表示
 
 ## 参照サイト
  * [Redmine(Apache+passenger) での SSL(自己署名) の設定 - hogehoge foobar Blog Style5](http://d.hatena.ne.jp/mrgoofy33/20110209/1297262978)
