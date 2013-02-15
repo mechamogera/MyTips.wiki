@@ -10,7 +10,7 @@
  1. ec2起動
 ```
 $ sudo yum update -y
-$ sudo yum install http mod_ssl openssl openssl-devel -y
+$ sudo yum install httpd mod_ssl openssl openssl-devel -y
 ```
  1. httpd設定
 ```
