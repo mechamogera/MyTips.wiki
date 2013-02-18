@@ -1,0 +1,8 @@
+* CloudWatchの監視項目が載ってるドキュメントを調べてみた、とりあえず代表的なやつだけ
+ * [ドキュメント | アマゾン ウェブ サービス（AWS 日本語）](http://aws.amazon.com/jp/documentation/)で「monitoring サービス名(省略しない)」で調べたら出てくる
+
+
+ * EC2：[Monitoring Your Instances with CloudWatch - Amazon Elastic Compute Cloud](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-cloudwatch.html)
+ * RDS：[Amazon CloudWatch Metrics, Namespaces, and Dimensions Reference - Amazon CloudWatch](http://docs.aws.amazon.com/AmazonCloudWatch/latest/DeveloperGuide/CW_Support_For_AWS.html#rds-metricscollected)
+ * EBS：[Monitoring the Status of Your Volumes - Amazon Elastic Compute Cloud](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-volume-status.html#ebs-metrics)
+ * ELB：[Monitoring Your Load Balancer Using CloudWatch - Elastic Load Balancing](http://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/US_MonitoringLoadBalancerWithCW.html)
