@@ -1,5 +1,5 @@
 * CloudWatchの監視項目が載ってるドキュメントを調べてみた、とりあえず代表的なやつだけ
- * [ドキュメント | アマゾン ウェブ サービス（AWS 日本語）](http://aws.amazon.com/jp/documentation/)で「monitoring サービス名(省略しない)」で調べたら出てくる
+ * [ドキュメント | アマゾン ウェブ サービス（AWS 日本語）](http://aws.amazon.com/jp/documentation/)で「monitoring サービス名(省略しない)」あたりで調べたら出てくる
 
 ### 監視項目
 
