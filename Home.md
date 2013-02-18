@@ -28,6 +28,7 @@
  * [[zabbixでホストの自動登録をしてみる]]
  * [zabbixでホスト登録するrubyスクリプト](https://gist.github.com/mechamogera/4689912)
  * [[zabbix_senderで任意のデータをサーバーで表示させてみる]]
+ * [Zabbix APIをRubyから利用する場合どのライブラリが良いのか調べてみる](https://gist.github.com/mechamogera/4689505)
 
 ## aws
 ### Amazon Linux関係
