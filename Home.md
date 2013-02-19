@@ -1,3 +1,5 @@
+* [Qiita](http://qiita.com/users/mechamogera@github)の方で技術メモを登録していくようにしてみました
+
 ### action script
  * [[action script3でhello world]]
  * [[action script3でクロスドメインの画像読み込みを試してみる]]
