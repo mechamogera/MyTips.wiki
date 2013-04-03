@@ -44,6 +44,7 @@ $ which gem
  1. gemなどインストール
 ```
 $ sudo gem install bundler --no-rdoc --no-ri
+$ sudo rbenv rehash
 $ bundle init
 $ bundle instal --path vendor/bundle
 ```
