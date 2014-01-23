@@ -1,4 +1,4 @@
-しばらく[Qiita](http://qiita.com/users/mechamogera@github)の方で技術メモを登録していくようにしてみます
+しばらく[Qiita](http://qiita.com/users/mechamogera)の方で技術メモを登録していくようにしてみます
 
 ### action script
  * [[action script3でhello world]]
