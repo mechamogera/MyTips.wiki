@@ -17,6 +17,7 @@ http = Net::HTTP.new("www.google.co.jp", 80)
 p http.get("/").cod
 ```
  * 以下のようなログが出力される
+
 ```
 opening connection to www.google.co.jp...
 opened
