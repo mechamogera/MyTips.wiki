@@ -7,12 +7,12 @@
 ## 手順
 
 ### 前準備
- 1. ec2起動
+ * ec2起動
 ```
 $ sudo yum update -y
 $ sudo yum install http mod_ssl openssl openssl-devel -y
 ```
- 1. httpd設定
+ * httpd設定
 ```
 $ echo "aaa" | sudo tee /var/www/html/index.html
 $ sudo cp /etc/httpd/conf.d/ssl.conf{,.org}
@@ -27,11 +27,11 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 
 $ sudo /etc/init.d/httpd start
 ```
- 1. http://[ec2のPublicDNS名]アクセス
+ * http://[ec2のPublicDNS名]アクセス
   * => aaaページ表示
 
 ### SSL設定
- 1. ssl設定
+ * ssl設定
 ```
 $ mkdir tmp
 $ cd tmp
@@ -42,7 +42,7 @@ $ chmod 400 server.crt server.key server.pem
 $ sudo cp server.crt /etc/pki/tls/certs/
 $ sudo cp server.key /etc/pki/tls/private/
 ```
- 1. httpd設定ssl対応
+ * httpd設定ssl対応
 ```
 $ sudo vi /etc/httpd/conf.d/test.conf
 $ sudo cat /etc/httpd/conf.d/test.conf
@@ -57,11 +57,11 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 </VirtualHost>
 $ sudo /etc/init.d/httpd restart
 ```
- 1. https://[ec2のPublicDNS名]アクセス
+ * https://[ec2のPublicDNS名]アクセス
   * => server.crtをブラウザに取り込んでおいて認証しておくとaaa表示
 
 ### クライアント認証設定
- 1. 自己CA証明書作成
+ * 自己CA証明書作成
 ```
 $ sudo mkdir -p /etc/pki/example/newcerts
 $ cd /etc/pki/example/
@@ -82,7 +82,7 @@ Organizational Unit Name (eg, section) []:
 Common Name (eg, your name or your server's hostname) []:www.example.com
 Email Address []:
 ```
- 1. クライアント証明用のファイル準備
+ * クライアント証明用のファイル準備
 ```
 $ sudo mkdir Client
 $ cd Client/
@@ -105,7 +105,7 @@ $ sudo vi openssl_ca.cnf
 $ sudo openssl ca -config openssl_ca.cnf -out client.crt -infiles client.csr
 $ sudo openssl pkcs12 -export -in client.crt -inkey client.key -certfile ../cacert.pem -name www.example.com -caname www.example.com -out pom.p12
 ```
- 1. httpd設定クライアント認証対応
+ * httpd設定クライアント認証対応
 ```
 $ sudo vi /etc/httpd/conf.d/test.conf
 $ sudo cat /etc/httpd/conf.d/test.conf
@@ -124,11 +124,11 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 </VirtualHost>
 $ sudo /etc/init.d/httpd restart
 ```
- 1. https://[ec2のPublicDNS名]アクセス
+ * https://[ec2のPublicDNS名]アクセス
   * => pom.p12をブラウザに取り込んでおくとaaa表示
 
 ### クライアント証明用のファイル準備(簡易バージョン)
- 1. サーバー設定
+ * サーバー設定
 ```
 $ mkdir tmp
 $ cd tmp
@@ -156,10 +156,41 @@ $ sudo cat /etc/httpd/conf.d/test.conf
 </VirtualHost>
 $ sudo /etc/init.d/httpd restart
 ```
- 1. https://[ec2のPublicDNS名]アクセス
+ * https://[ec2のPublicDNS名]アクセス
   * => server.p12をブラウザに取り込んでおくとaaa表示
+
+## クライアント証明書更新手順
+### 前回のクライアント証明書を無効化
+
+ * 証明書無効化
+
+```
+$ cd /etc/pki/example/Client/
+
+# client.crtは前回作成したもの
+$ sudo openssl ca -config openssl_ca.cnf -revoke client.crt
+
+# crlnumberは初回のみ作成
+$ echo "00" | sudo tee -a /etc/pki/example/crlnumber
+
+$ sudo openssl ca -config openssl_ca.cnf -gencrl -out crl`date '+%Y%m%d'`.pem
+```
+
+### 新しいクライアント証明書を作成
+
+ * 新しいクライアント証明書作成
+```
+$ sudo openssl req -new -key client.key -out client`date '+%Y%m%d'`.csr -sha1
+$ sudo openssl ca -config openssl_ca.cnf -out client`date '+%Y%m%d'`.crt -infiles client`date '+%Y%m%d'`.csr
+$ sudo openssl pkcs12 -export -in client`date '+%Y%m%d'`.crt -inkey client.key -certfile ../cacert.pem -out pom`date '+%Y%m%d'`.p12
+```
+ * httpdリロード
+```
+$ sudo /etc/init.d/httpd reload
+```
 
 ## 参照サイト
  * [Redmine(Apache+passenger) での SSL(自己署名) の設定 - hogehoge foobar Blog Style5](http://d.hatena.ne.jp/mrgoofy33/20110209/1297262978)
  * [黒ぶちメガネのblog » Blog Archiv » Apacheのクライアント認証をしてみた。](http://www.kurobuti.com/blog/?p=3205)
  * [Apache-sslでクライアント認証](http://park12.wakwak.com/~vfr/debian/web/apache-ssl/index.html)
+ * [オレオレ認証局でクライアント認証 ～ ウェブの Basic 認証をリプレース | OPTPiX Labs Blog](http://www.webtech.co.jp/blog/developer-news/1780/)
