@@ -1,3 +1,7 @@
+以下の記事に引っ越しました。
+http://qiita.com/mechamogera/items/d9ea1cf043e976641a23
+
+
  * 以下のような感じでnet/httpの通信内容を確認できる
   * initializeを再定義しているのはライブラリ中での通信も補足できるようにするため
 
