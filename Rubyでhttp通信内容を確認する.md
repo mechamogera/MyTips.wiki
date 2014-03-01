@@ -1,5 +1,5 @@
-以下の記事に引っ越しました。
-http://qiita.com/mechamogera/items/d9ea1cf043e976641a23
+ * 以下の記事に引っ越しました、ここはもうメンテしません。
+  * http://qiita.com/mechamogera/items/d9ea1cf043e976641a23
 
 
  * 以下のような感じでnet/httpの通信内容を確認できる
