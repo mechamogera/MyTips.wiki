@@ -145,6 +145,16 @@ $ sudo /etc/init.d/postfix reload
 ```
  * gmailからtest-hoge@mail.example.comにメールを送信してみる => 受信OK
 
+## メール転送
+
+* 受信したメールを転送したい時の設定
+
+```
+$ sudo vi /etc/aliases
+admin:         [転送先e-mail]
+$ sudo newaliases
+```
+
 ## 参照サイト
  * [メールサーバー構築(Postfix+Dovecot) - CentOSで自宅サーバー構築](http://centossrv.com/postfix.shtml)
  * [Amazon EC2 (Amazon Linux) での Postfix インストールと設定｜道はなくても進むのだ。](http://blog.genies-ag.jp/2011/08/amazon-ec2-amazon-linux-postfix.html)
