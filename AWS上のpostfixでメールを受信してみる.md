@@ -1,3 +1,6 @@
+[2015/06/15追記]この記事の内容はCloudFormationで自動化しています
+http://qiita.com/mechamogera/items/f3d5411e55afd4f74db6
+
 ## AWS環境
 * EC2インスタンス
  * AMI：Amazon Linux AMI 2012.09
