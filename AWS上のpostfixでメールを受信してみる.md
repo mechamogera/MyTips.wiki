@@ -100,6 +100,11 @@ $ sudo diff -u /etc/postfix/main.cf{.org,}
 +message_size_limit = 10485760
 ```
 1. システムのアカウントを利用するように設定
+(Ubuntuの場合？)
+```
+sudo apt-get install sasl2-bin
+```
+
 ```
 $ sudo /etc/rc.d/init.d/saslauthd start
 $ sudo chkconfig saslauthd on
