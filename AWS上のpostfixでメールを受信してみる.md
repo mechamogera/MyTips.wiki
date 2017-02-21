@@ -1,6 +1,9 @@
 [2015/06/15追記]この記事の構築手順はCloudFormationで自動化しています。
 http://qiita.com/mechamogera/items/f3d5411e55afd4f74db6
 
+**一時的な利用程度しか考えていません。**
+**恒久的にpostfixを動かす場合はセキュリティ面のチェックが必要です。**
+
 ## AWS環境
 * EC2インスタンス
  * AMI：Amazon Linux AMI 2012.09
@@ -119,6 +122,9 @@ $ sudo /etc/rc.d/init.d/postfix start
 $ sudo chkconfig postfix on
 ```
 1. ユーザ作成
+
+**ユーザ名とパスワードがいい加減なので気をつけて下さい**
+
 ```
 $ sudo mkdir -p /etc/skel/Maildir/{new,cur,tmp}
 $ sudo chmod -R 700 /etc/skel/Maildir/
